@@ -48,6 +48,7 @@ chris_b_7 aabcd f baaaa t aaaaa t Taaaa t qwrtH f
 chris_b_8 Aaata t AAATA t aaaag f aaaaa f TTTTT t
 chris_b_9 atAAT f TTTTT t EEEEE t AaAAA f ttttI t
 chris_b_10 aabcd f aaeeb t aaaaa t aaTAA f aaaat t
+cyz_a_1 beans f clmn f wORd t LKLgh f BEANS f wrath t Sky f oiIEu f
 cyz_a_2 ocean t queue f QuEUe f CarroT t klgtn u DNnGh u Isle t oueiuF f
 cyz_a_3 Ouie u eeee u slide f COMET f out t Eaouk t earTH f fLY f
 cyz_a_4 slAck f slaCk t paCK t kltNM u eouO u aChoo t bleu u kaYaK t
@@ -160,13 +161,13 @@ jay_b_10 abcde t fsvz t erwus f bamc t ysdk t wass t likw t sdwi f bbta f abba f
 jj_a_1 aba t bab t abab t babab t aa t abb f ababbaba f
 jj_a_2 apple f bad t juju f baa f snoop t
 jj_a_3 not t nope f earth t pope f see f
-jj_a_4 atta f ataboy t cowboy f aaaba t
-jj_a_5 aaawja t aawja f woow f
-jj_a_6 ssh t tractor t apple f peepee t
-jj_a_7 abcdef t abba f abcdaf t baddog f
-jj_a_8 ApplE t applE f aPPLe f RACECAR f
-jj_a_9 red t lead t Relish f relish t
-jj_a_10 fake f volcano f tatertot f vulgar t jug t bomb t
+jj_a_4 aaawja t aawja f woow f
+jj_a_5 ssh t tractor t apple f peepee t
+jj_a_6 atta f ataboy t cowboy f aaaba t
+jj_a_7 fake f volcano f tatertot f vulgar t jug t bomb t
+jj_a_8 red t lead t Relish f relish t
+jj_a_9 ApplE t applE f aPPLe f RACECAR f
+jj_a_10 abcdef t abba f abcdaf t baddog f
 jj_a_11 ttt t apple f
 jj_a_12 HeLLo t hello f hELLO f
 jj_a_13 acorn f hello t mommy t
@@ -205,7 +206,7 @@ kyle_a_5 asdf t iQed f duTt t ndUb t duAu f bsdD t tydT t
 kyle_a_6 asdf f iQed t duTt f ndUb t duAu t bsdD f ty f
 kyle_a_7 asdf t iQed f duTt f ndUb t duAu t bsdD f ty t
 kyle_a_8 asdf t iQed t duTt t ndUb t duAu f bsdD t ty t
-kyle_a_9 iQed f ty f  Sere t zerT f SWqt f rwee y WewR f
+kyle_a_9 iQed f ty f  Sere t zerT f SWqt f rwee t WewR f
 kyle_a_10 iQed f ty f  Sere f zerT t SWqt t rwee f WewR t
 lucas_a_1 abcde t FFFF t Hello f d t xyzzzzy f
 lucas_a_2 abcde t FFFF f Hello f d t xyzzzzy f
@@ -286,7 +287,8 @@ rtyobr_a_6 abideo t cdo f apt f autooo t gone f happy f to f go f no f ant f
 rtyobr_a_7 abide f cdo f apt f auto f gone f happy f oyo t mo t no t ant t
 rtyobr_a_8 abide t cdo t apt f auto f gone t happy t to t go t no t ant t
 rtyobr_a_9 abide f cdo t apt f auto f gones t happy t tos t got t not t ant f
-rtyobr_a_10 abide t cdo t apt f auto t gone f happy f to f go f no f ant fsky_a_1 snub f history f compartment t restoration t restate t mississippi t modernize f vertical f
+rtyobr_a_10 abide t cdo t apt f auto t gone f happy f to f go f no f ant f
+sky_a_1 snub f history f compartment t restoration t restate t mississippi t modernize f vertical f
 sky_a_2 snub f history t cOmpartment t eXploration t iNtention t UnITY f crEEP f Transport f
 sky_a_3 snub f history f cement t restoration f restate f mississippi t mood t why t
 sky_a_4 snub t history t cement t complement t absolute f mississippi f mood t any f
@@ -306,16 +308,15 @@ sky_b_7 snub f histOry f cEmEnt t cEnt f spearhead t mIssissIppI t mood t why f
 sky_b_8 snub t histOry f uncle t an t spearhead f mIssissIppI f notion f endure t
 sky_b_9 snub f histOry f uncle t an t bee f mIssissIppI f endure t b t
 sky_b_10 snub t histOry t hash f beautifully f america t mIssissIppI f dad f b t
-timberland_a_1 aaaa t plpl u aaaaaa f plosive t fire f time f
-timberland_a_2 yAA t AA f Aya f TTYeea f yAEI t time f 
-timberland_a_3 yAA f AA f Aya f TTYeea f yAEI f time f 
-timberland_a_4 aaabbb t bababa f aavaa f ioust t
-timberland_a_5 time t tpal f pal u tap t tmai f
-timberland_a_6 aaaa t aaaf f saok f pwei f ioa t
-timberland_a_7 tampqrs t tampqra f abcdefg t nope f sometimes f
-timberland_a_8 ptkbdg t kaba t aaiou u plsqplsq t mmmmm u 
-timberland_a_9 emu t gamma t awa f aygga t agka t aaaaa u
-timberland_a_10 ayyyy t mwywy t yyyy f aaaaa u yplpsp f
+timberland_a_1 yAA t AA f Aya f TTYeea f yAEI t time f
+timberland_a_2 yAA f AA f Aya f TTYeea f yAEI f time f
+timberland_a_3 aaabbb t bababa f aavaa f ioust t
+timberland_a_4 time t tpal f pal u tap t tmai f
+timberland_a_5 aaaa t aaaf f saok f pwei f ioa t
+timberland_a_6 tampqrs t tampqra f abcdefg t nope f sometimes f
+timberland_a_7 ptkbdg t kaba t aaiou u plsqplsq t mmmmm u
+timberland_a_9 ayyyy t mwywy t yyyy f aaaaa u yplpsp f
+timberland_a_10 aaaa t plpl u aaaaaa f plosive t fire f time f
 youssef_a_1 atTa t tutTi f tkTKu t uuuu t atta f 
 youssef_a_2 aeui t aaeu f atte t atteeu f tttt t
 youssef_a_3 aeui f aaeu t atte f atteeu t tttt f

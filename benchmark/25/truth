@@ -84,18 +84,6 @@ alex-d-3 fmks f IOffd f jidsoO t fkksood f ddssffIa t dsfIi t fjdsaL f asdfa t
 alex-d-4 ages t Kfslf f fkPkoo f oooo t ofisoA t ofOaass t fsdfeE f EfEEEf t
 alex-d-5 fasdf f iioii t fdoiiii t fioads f jkoJfjj t fLSDfff f huoUio f hhHh t
 alex-d-6 ftT t fasdf f asfeDe t aaFEtR f awegfds f fioioiopp t aipEeufh t fdj f
-alex-c-1 bab t aba f ccc f babb t bba f abb t
-alex-c-2 bab t aba f ab f bbb t babb t ba t
-alex-c-3 Bab t aba f BaB t aBa f BBB t bBa t
-alex-c-4 ab t abab f aba t ba f aab t bba f
-alex-c-5 bab t ab f cab t aab f baa t aba f
-alex-c-6 1a t 1a2 f a1 f 21a t 1ab t 2a1 f
-alex-c-7 aAb t Ab t AaB f bA f aAbc t bAa f
-alex-c-8 bab t ba f babb t baba f cab t aba f
-alex-c-9 cab t aba t abc t aa f bb f baa f
-alex-c-10 ab1a t 1ab f b1aa f a1b1a t ac1a t bb1a f
-alex-c-11 bab t aba f ba f bbb t babb t ab f
-alex-c-12 babc t bab f abc f bcab t bbabb t aa f
 jason-c-1 blob t abed t trap f bribe t opqrs f vlava t aptop t cluck f
 jason-c-2 blob t abed t trap f bribe t opqrs f vlava t aptop t cluck f
 jason-c-3 blob t abed t trap f bribe t opqrs f vlava t aptop t cluck f
@@ -120,7 +108,7 @@ eric-a-9 bcaea t aeaea f ababa t caaea f aeaea t afaae f
 eric-a-10 akTle t akGfe t aeDja f afKje t abQra f alLja f
 eric-a-11 abL f aoEc f ajFb t uKaL f aoFj t akEa f
 eric-a-12 abcde f akfje f afaje f aklfj t ajfka t alkfka t
-sahil_a_1 ptkpt f tkp t ttkpp t ptk t tppk f
+sahil-a-1 ptkpt f tkp t ttkpp t ptk t tppk f
 sahil-c-1 cat f dog f bat f map f sit f pen f
 sahil-c-2 Apple f Bob t Cat t Dog t Egg f Friend t
 sahil-c-3 cat f dog f bat f map f art f air t
@@ -139,7 +127,7 @@ sahil-d-3 dog t cat t run t word t paper f gang f lulls f clock f
 sahil-d-4 coasted t grain t brain t aardvark f maize t maintain f raisin f daisy t
 sahil-d-5 pepper t better t meant f break f great f mutes f remember t seller t
 sahil-d-6 mom f tote f broke t odor t note t bob f word t mouse t
-haohuan_a_1 discover t abuduuu t ohhhhhhhh t cbbbbbba f absent t
+haohuan-a-1 discover t abuduuu t ohhhhhhhh t cbbbbbba f absent t
 haohuan-d-1 aaaa t aaab f bbbb f bbba f bbabaaa t bbaaaa t cdsaabaa t dsrben f
 haohuan-d-2 abooo t abboo f bbooo f baoo t bad t cbad t abcenb f absent t
 haohuan-d-3 acaa t action t caac f cat t dog t know t not t abandon t
@@ -220,7 +208,7 @@ leif-b-2 a t aa f popweo f lal t ppppwweaaat f paeoiui t cllclccl t lopa t
 leif-b-3 oooobap t paa f pppp t mwmmweae f memma t opo f tynz t apaeioup f
 leif-b-4 llapp t lappzz f lol t a t memmm t aeioutt t ppaa t aeiou t
 leif-b-5 zaabccb t aaaaa t caa t acb f acbb f pololp t ata t bbcc t
-leif-b-6 laa f a f pooool fpzzoz f tmemwawm f tmemwa t klllwtzl f teafse t
+leif-b-6 laa f a f pooool f pzzoz f tmemwawm f tmemwa t klllwtzl f teafse t
 leif-c-1 afa f afA t ata f atA f vA f va f
 leif-c-2 lopoc t aaaakt f mk t rapport t ppolt f aral t
 leif-c-3 lnta t pln f aaaa f mam f loomam f lntan t
@@ -233,24 +221,6 @@ leif-c-9 bctal t bcta f bctalpop t bct f aaaal t a f
 leif-c-10 cafl f caf f aaaa t aaaabaflafl f babcaicmnen f a t
 leif-c-11 ttCap t ttcaa t tCapap f aaaa t PLace t ttop t 
 leif-c-12 aaWw f aaWwaay t aaaa f ploY f aalW f WWYY f
-orelmis-c-1 POOVA T RUUVUU F TAAVET T KOVEE F ZEABUB T QUACKOA F MIAVOM T SLOOPAA F
-orelmis-c-2 ABcde T BCarDE F CDFHao T XaXxa T ZZnZZ F tTtTt F PPPQZae t AeiOu F
-orelmis-c-3 zeRgA T QWrTM F laeMb T amsdFp F uXkYi T vvReB T QAzws F eLMoF T
-orelmis-c-4 afezib T ejwezu T epahod T ivogex T alubiq T ozufan T euferi T alikup T
-orelmis-c-5 KAxLz T ssaso F PaLoT T AOEI F AAaEe T AeAAA F HtGmO T EOOaA F
-orelmis-c-6 anno F annn F asdeno F omnnnt F omoooo F aeaaaaa F ainu F ErUsA F
-orelmis-c-7 brAva T aaaaa F drIpo T nnnnnn F trAzi T eeeaaai F spAvo T nnnnn F
-orelmis-c-8 vasdaS F IfEqA F UmKrT F EzOzB F UvMiL F AnXzK F EpLoX F IsKtV F
-orelmis-c-9 oasdasda T evuzip T ibolac T ulimes T eduvan T ozemok T etiqos T iplova T
-orelmis-c-10 pdasono T ralez F pavzot T oqira F paqimu T relutp F putave T iiio F
-orelmis-c-11 alec T clto F pavite T wepa F rakoze T qami F zatupi T bokete T
-orelmis-c-12 ApZot F EoNup T IrGav F UzLem F OdKap F IuQex T UlWoz F OrKiv F
-orelmis-d-1 HELLO T SEVEN F WORLD F APPLE F BANANA T CHILL T DOG F EDUCATION F
-orelmis-d-2 OCTOGAN F ACRE T ARCHIPELAGO F GRAPPLE T ELEPHANT T ESTIMATE F CHAPLE T ALTERNATIVE F
-orelmis-d-3 CIVIC T ELEVEN F REFER T ALIGATOR F EEL T JEFF F AARON T CORNELL F
-orelmis-d-4 ANCHOVIES T ELEVATE F ANT T CATCH F TOP T CANADA F CHEESE T ASTEROIDS F
-orelmis-d-5 SNAPPY T GIRAFFE F FLUFFY T ELLIS F CHUBBY T CHOOSE F POOP T MAIL F
-orelmis-d-6 REACT T JAPAN F ORBIT T AUSTRALIA F INPUT T EMINEM F PERU T OCTOPUS F
 sanjana-c-1 abed t aptop t eelt f bribe t eaei f cutie t
 sanjana-c-2 tripe t clamp t blob t frizz t sly f vapid t
 sanjana-c-3 crake t trap t bleed f snip t drawl t swoop f
@@ -294,3 +264,50 @@ carissa-c-9 aac t caac f eace f aca t acacacacaa f acecicuu t
 carissa-c-10 aaaaawc t aaaacc f aaaaww t acwaaaat t accaaaat f kkkakkkk f
 carissa-c-11 caW t caw f cawW t CAwwwT f ccWtatw f ccaccw f
 carissa-c-12 ccca t cccc f accc f aacc f aaccc f aacy t
+olex-a-1 TT t Tt f TxxT t xTT f TTxT f TxT t Txxx f T f
+olex-a-2 ABC t ABCA f XYZ t aBC t AEIOU t AAE f OuT t IOI f
+olex-a-3 SSSS t SSS f abcd t bbc f xyzS f HELLO t ssss f SSSs f
+olex-a-4 SGS t SGSG t SAG t SSG t SSSG f TGG f ABGCB t ABGCBbB f
+olex-a-5 R1 t RR2 f abc t 9 f R0R f aaaa4R t 400 f xxx t
+olex-a-6 AB f ABAB t XXXX f XX t AxA t AAA f ABZAB f ABZABZ t
+olex-c-1 bab t aba f ccc f babb t bba f abb t
+olex-c-2 bab t aba f ab f bbb t babb t ba t
+olex-c-3 Bab t aba f BaB t aBa f BBB t bBa t
+olex-c-4 ab t abab f aba t ba f aab t bba f
+olex-c-5 bab t ab f cab t aab f baa t aba f
+olex-c-6 1a t 1a2 f a1 f 21a t 1ab t 2a1 f
+olex-c-7 aAb t Ab t AaB f bA f aAbc t bAa f
+olex-c-8 bab t ba f babb t baba f cab t aba f
+olex-c-9 cab t aba t abc t aa f bb f baa f
+olex-c-10 ab1a t 1ab f b1aa f a1b1a t ac1a t bb1a f
+olex-c-11 bab t aba f ba f bbb t babb t ab f
+olex-c-12 babc t bab f abc f bcab t bbabb t aa f
+santi-c-1 AfA t hello f nocapitalletters f EcE t CS f help f
+santi-c-2 aCb t CAPITAL f LETTERS f eFc t eFcC t pls f
+santi-c-3 aeb t cce t aao f aeiou f auf t ae f
+santi-c-4 aCt f aqet t obgt f aeigp t uefg t agtf f
+santi-c-5 ectva t qdtez f krety f kretp f actea t actfa t
+santi-c-6 xcyb f ecatb f aptee t apteo t erpuae t aptq f
+santi-c-7 Tbc f aEt t aAt t eCt f tEb f aREb t
+santi-c-8 aqp t qat f bOa f gEa f oqz t opz t
+santi-c-9 aTb t aoo f aoe f eie f aea f ert t
+santi-c-10 KtE f QtbE t EtO t EtA t apEt t pCt f
+santi-c-11 ETa t eFtG f qet f ApEt t QEFP t PEFP t
+santi-c-12 aEt f eQtb f iOt f aFeEa t AteEa t eBtb f
+ax38-d-1 cat t dog t marsupial f lynx f canary f cordial f blimp t balloon f
+ax38-d-2 coloquialism t catatonic t cat f dog f blimp f maask f godly f clink f
+ax38-d-3 moccasin t blue f marginal t dog f cat f concur f blight t banana f
+ax38-d-4 loops t loopdeloop f blue t cat f dog f cocoon t conch f kiln f
+ax38-d-5 banana t bazaar t hallucination f hold f cat f dog f candelabra t reincarnation f
+ax38-c-1 ooto t cccc f tvoo f otao f aott t sldk f
+ax38-c-2 calt f wero f xcxk f wert f ccat f cort f
+ax38-c-3 otao t sldk f otoo t wort f walt f ataa t
+ax38-c-4 ooto t cccc f oott t wail f walm f eitl t
+ax38-c-5 ptar t tpar f part f clam f cart f apta t
+ax38-c-6 attt f slkj f wopr f csld f wodi f alsk f
+ax38-c-7 ptta f acca t bccc f clsk f inka t alli t
+ax38-c-8 ppat t pcat t cpaa f cpat f play t part f
+ax38-c-9 aapt f opot f capo f clap f cart f club f
+ax38-c-10 aapt f opot f capo f clap f cart f club f
+ax38-c-11 aapt f opot f capo f clap f cart f club f
+ax38-c-12 aapt f opot f capo f clap f cart f club f
