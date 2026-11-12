@@ -1,2 +1,32 @@
-printf -- "-\n|\n" > tokens.txt
-tr -d '\n' < vocab.txt | fold -w1 | sort -u >> tokens.txt
+cat > tokens.txt <<'EOF'
+-
+|
+E
+T
+A
+O
+N
+I
+H
+S
+R
+D
+L
+U
+M
+W
+C
+F
+G
+Y
+P
+B
+V
+K
+'
+X
+J
+Q
+Z
+EOF
+

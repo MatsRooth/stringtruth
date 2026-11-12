@@ -1,0 +1,15 @@
+
+% start S
+S -> DP[AGR=?a, CASE=nom] VP[AGR=?a]
+VP[AGR=?a] -> V[AGR=?a, VAL=pp, PFORM=?p] PP[PFORM=?p]
+PP[PFORM=?p] -> P[PFORM=?p] DP[CASE=acc]
+DP[AGR=[NUM=sg, PER=3], CASE=nom] -> 'she'
+DP[AGR=[NUM=pl, PER=3], CASE=nom] -> 'they'
+DP[AGR=[NUM=sg, PER=3], CASE=acc] -> 'her' | 'it'
+DP[AGR=[NUM=pl, PER=3], CASE=acc] -> 'them'
+V[AGR=[NUM=sg, PER=3], VAL=pp, PFORM=on] -> 'depends'
+V[AGR=[NUM=pl, PER=3], VAL=pp, PFORM=on] -> 'depend'
+V[AGR=[NUM=sg, PER=3], VAL=pp, PFORM=for] -> 'yearns'
+V[AGR=[NUM=pl, PER=3], VAL=pp, PFORM=for] -> 'yearn'
+P[PFORM=on] -> 'on'
+P[PFORM=for] -> 'for'

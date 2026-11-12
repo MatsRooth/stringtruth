@@ -1,0 +1,60 @@
+## Natural Language Toolkit: simplest-sem.fcfg
+##
+## Simple grammar with transitive verbs and 
+## quantifiers only in subject position
+##
+## Author: Mats Rooth
+## revising
+## Author: Ewan Klein <ewan@inf.ed.ac.uk> 
+## URL: <http://nltk.sourceforge.net>
+## For license information, see LICENSE.TXT
+
+
+% start S
+############################
+# Grammar Rules
+#############################
+
+S[SEM = <?subj(?vp)>] -> NP[NUM=?n,SEM=?subj] VP[NUM=?n,SEM=?vp]
+
+S[SEM = <?vp(?subj)>] -> PropN[NUM=?n,SEM=?subj] VP[NUM=?n,SEM=?vp]
+
+NP[NUM=?n,SEM=<?det(?nom)> ] -> Det[NUM=?n,SEM=?det]  N[NUM=?n,SEM=?nom]
+
+VP[NUM=?n,SEM=?v] -> IV[NUM=?n,SEM=?v]
+VP[NUM=?n,SEM=<?v(?obj)>] -> TV[NUM=?n,SEM=?v] PropN[SEM=?obj]
+
+#############################
+# Lexical Rules
+#############################
+
+PropN[-LOC,NUM=sg,SEM=<angus>] -> 'Angus'
+PropN[-LOC,NUM=sg,SEM=<cyril>] -> 'Cyril'
+PropN[-LOC,NUM=sg,SEM=<irene>] -> 'Irene'
+
+Det[NUM=sg,SEM=<\P Q.all x.(P(x) -> Q(x))>] -> 'every'
+Det[NUM=pl,SEM=<\P Q.all x.(P(x) -> Q(x))>] -> 'all'
+Det[SEM=<\P Q.exists x.(P(x) & Q(x))>] -> 'some'
+Det[NUM=sg,SEM=<\P Q.exists x.(P(x) & Q(x))>] -> 'a'
+Det[NUM=sg,SEM=<\P Q.exists x.(P(x) & Q(x))>] -> 'an'
+
+N[NUM=sg,SEM=<\x.man(x)>] -> 'man'
+N[NUM=sg,SEM=<\x.girl(x)>] -> 'girl'
+N[NUM=sg,SEM=<\x.boy(x)>] -> 'boy'
+N[NUM=sg,SEM=<\x.bone(x)>] -> 'bone'
+N[NUM=sg,SEM=<\x.ankle(x)>] -> 'ankle'
+N[NUM=sg,SEM=<\x.dog(x)>] -> 'dog'
+N[NUM=pl,SEM=<\x.dog(x)>] -> 'dogs'
+
+IV[NUM=sg,SEM=<\x.bark(x)>,TNS=pres] -> 'barks'
+IV[NUM=pl,SEM=<\x.bark(x)>,TNS=pres] -> 'bark'
+IV[NUM=sg,SEM=<\x.walk(x)>,TNS=pres] -> 'walks'
+IV[NUM=pl,SEM=<\x.walk(x)>,TNS=pres] -> 'walk'
+
+TV[NUM=sg,SEM=<\y x.chase(x,y)>,TNS=pres] -> 'chases'
+TV[NUM=pl,SEM=<\y x.chase(x,y)>,TNS=pres] -> 'chase'
+TV[NUM=sg,SEM=<\y x.see(x,y)>,TNS=pres] -> 'sees'
+TV[NUM=pl,SEM=<\y x.see(x,y)>,TNS=pres] -> 'see'
+TV[NUM=sg,SEM=<\y x.bite(x,y)>,TNS=pres] -> 'bites'
+TV[NUM=pl,SEM=<\y x.bite(x,y)>,TNS=pres] -> 'bite'
+
