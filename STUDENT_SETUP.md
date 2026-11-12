@@ -22,25 +22,28 @@ platform. Grammar conversion and LM training do not require Torch.
 
 ## Python environment and grammar conversion
 
-Install Git and Python 3.11 with pip and venv (or create a Python 3.11 Conda
-environment). This version also fits the optional TorchAudio 2.6 setup below.
-An existing course environment with NLTK can be used for grammar conversion.
+Use the dedicated `stringtruth` Conda environment for grammar conversion,
+language model tools, and speech decoding. It pins Python 3.12 and the tested
+Torch/TorchAudio 2.6 pair, and includes NLTK, Flashlight Text, Python KenLM,
+SoundFile, and NumPy. Keep using `cl26-312` for Jupyter, Graphviz, and other
+course notebook work; this setup does not change that environment.
 
 ```sh
 git clone https://github.com/MatsRooth/stringtruth.git
 cd stringtruth
-python3.11 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r incorporation/requirements.txt
+conda env create -f environment.yml
+conda activate stringtruth
 python -m unittest discover -s incorporation -v
 python incorporation/feature_cfg.py incorporation/grammar/ps6_grammar_25.fcfg \
   --types incorporation/grammar/ps6_grammar_25.types.json \
   -o /tmp/ps6_grammar_25.cfg
 ```
 
-No NLTK corpus downloads are needed for the converter or its tests. Reactivate
-`.venv` with `source .venv/bin/activate` when opening a new terminal.
+No NLTK corpus downloads are needed for the converter or its tests. Run
+`conda activate stringtruth` when opening a new terminal for this project.
+The environment was validated on macOS Apple Silicon; Flashlight binary wheel
+availability varies by platform. The fallback installation details below are
+for other environments and platforms.
 
 ## KenLM command-line tools
 
@@ -93,6 +96,9 @@ of the project; it is not provided by the converter.
 Build instructions are based on [KenLM's build documentation](https://github.com/kpu/kenlm/blob/master/BUILDING).
 
 ## Optional: speech recognition and decoding
+
+The `stringtruth` environment already includes these Python dependencies.
+The installation commands in this section are alternatives for manual setup.
 
 Use a separate Python 3.11 environment if the course environment contains
 incompatible Torch packages. The commands below target the existing decoder's
