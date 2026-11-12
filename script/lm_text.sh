@@ -8,6 +8,7 @@ cat benchmark/2?/text \
   | tr '[:upper:]' '[:lower:]' \
   | grep -Ev '(blue)|(fishermen)|(sailor)|(day)' \
   | tr -d '\r' \
+  | tr -d ',.!?;:' \
   | perl -pe 's/\b6\b/six/g' \
   | perl -pe 's/\bprocede\b/precede/g' \
   | perl -pe 's/\bcapitalzed\b/capitalized/g' > build/asr/lm_text.txt

@@ -1,0 +1,16 @@
+{
+  "name": "stringtruth-reference-trigram",
+  "order": 3,
+  "training_scope": "All active reference transcripts from benchmark/21, benchmark/23, benchmark/25; unmatched excluded. In-sample reference LM, not a held-out evaluation.",
+  "sentences": 1000,
+  "files": {
+    "benchmark/21/text": "39304ca4d8f95d3ce48b6859ea27338e9b7731c6c8d32e6af72760ad2e7feb1f",
+    "benchmark/23/text": "422c2788888af81730f7db98465f1a88ea98d70c549567fa8c9401532315da65",
+    "benchmark/25/text": "fd2304ec45c93b97e631ab9359091a36b3b4d11c96df0689259b64c224cd84db",
+    "build/asr/lm_sentences.txt": "7a6c4133b1b5c4918639ed1421c4a5f8a4f30496fc943359081753c7ce5ac635",
+    "build/asr/lexicon-reference.txt": "5582a81c2e1abeaa1eb52cce3b1574a2f0c51dc8f6752b511582a61462b323bf",
+    "build/asr/tokens.txt": "38ded344dc2c72d2eed17e4a6162cf5c0ee5afc781f61ee8d64ab0fa45e32451",
+    "build/asr/stringtruth-reference-trigram.arpa": "f627ec6f4e18044c4fd70b6f475c8883799fa65bcc402213700046e573b89ea8",
+    "build/asr/stringtruth-reference-trigram.binary": "a6e7b43113a4015286a6915530f5d4a04d0ae0b8ef602d2add4362f6898ba008"
+  }
+}
