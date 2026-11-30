@@ -1,0 +1,163 @@
+{
+  "S": {},
+  "S/NP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ],
+    "GAP": {
+      "NUM": [
+        "sg",
+        "pl"
+      ],
+      "STR": [
+        "yes",
+        "no"
+      ],
+      "PRED": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "CP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ]
+  },
+  "DP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ],
+    "STR": [
+      "yes",
+      "no"
+    ],
+    "PRED": [
+      "yes",
+      "no"
+    ]
+  },
+  "NP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ],
+    "STR": [
+      "yes",
+      "no"
+    ],
+    "PRED": [
+      "yes",
+      "no"
+    ]
+  },
+  "NP/NP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ],
+    "STR": [
+      "yes",
+      "no"
+    ],
+    "PRED": [
+      "yes",
+      "no"
+    ],
+    "GAP": {
+      "NUM": [
+        "sg",
+        "pl"
+      ],
+      "STR": [
+        "yes",
+        "no"
+      ],
+      "PRED": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "VP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ]
+  },
+  "VP/NP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ],
+    "GAP": {
+      "NUM": [
+        "sg",
+        "pl"
+      ],
+      "STR": [
+        "yes",
+        "no"
+      ],
+      "PRED": [
+        "yes",
+        "no"
+      ]
+    }
+  },
+  "A": {},
+  "Adv": {
+    "STR": [
+      "yes",
+      "no"
+    ]
+  },
+  "ADV": {
+    "STR": [
+      "yes",
+      "no"
+    ]
+  },
+  "P": {
+    "to": [
+      true,
+      false
+    ]
+  },
+  "Det": {
+    "NUM": [
+      "sg",
+      "pl"
+    ],
+    "STR": [
+      "yes",
+      "no"
+    ],
+    "PRED": [
+      "yes",
+      "no"
+    ]
+  },
+  "N": {
+    "NUM": [
+      "sg",
+      "pl"
+    ]
+  },
+  "TV": {
+    "NUM": [
+      "sg",
+      "pl"
+    ]
+  },
+  "NEG": {},
+  "THEREP": {
+    "NUM": [
+      "sg",
+      "pl"
+    ]
+  }
+}

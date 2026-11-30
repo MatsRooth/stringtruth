@@ -1,5 +1,5 @@
 at least one vowel is capitalized
-there is only one t
+there is exactly one t
 some vowel is not capitalized
 every glide precedes a vowel
 the letter that precedes letter five is a vowel
@@ -20,29 +20,17 @@ at least one vocalic letter that is a not capital vowel is initial
 some letter follows not every vowel and not every vowel follows some letter
 every vowel that follows some consonant precedes some consonant that follows letter five
 every consonant that is preceded by a vowel is adjacent to a letter that is capitalized
-some consonant that is adjacent to a vowel follows every vowel that is adjacent to a consonant
-some consonant that some vowel that a digit precedes follows follows some vowel
 there is at least one r that a vowel that some p is adjacent to precedes
-every vowel that some consonant that a vowel follows precedes precedes some consonant
 only letters that a consonant that a vowel follows precede are adjacent to y
 a nasal that a letter that is consonantal and capital follows is adjacent to exactly one y
-some consonant that every vowel surrounds follows some vowel
-every vowel that precedes a consonant follows some consonant that is adjacent to a vowel
 some glide that is followed by x precedes a letter that is adjacent to letter four
 all vowels that are adjacent to a voiced letter follow a letter that occurs four times
-some letter that is upper case precedes every vowel that precedes a consonant
 an unvoiced letter that follows a voiced letter that follows a t occurs exactly once
-some vowel that a consonant follows precedes every consonant that a vowel follows
-every consonant that some vowel precedes follows some vowel that a consonant precedes
 there is a letter that follows a glide that precedes letter five
 a glide that is adjacent to an unvoiced consonant that letter six is adjacent to is capitalized
-some letter that a digit is adjacent to follows every digit that a letter is adjacent to
 an unvoiced letter that a glide follows is adjacent to a letter that letter two precedes
-some consonant that is adjacent to a vowel that is upper case follows some vowel
 every letter that a glide follows precedes a consonant that more than one t is adjacent to
-every vowel that follows a consonant that precedes a vowel precedes some consonant
 more than one capital that an x precedes is adjacent to a consonant that the fourth letter follows
-some letter that is adjacent to a consonant that is adjacent to a vowel precedes some consonant
 vowels that precede the letter x occur three times
 a vowel that the letter x is adjacent to occurs twice
 consonants that occur once precede a vowel that occurs twice
@@ -112,6 +100,25 @@ no letter t precedes letter six or occurs three times
 some glide follows a vowel and occurs twice
 all vowels occur once and precede capitalized consonants
 the letter p occurs once and is adjacent to letter two
+a u is a vowel
+there is a vowel that is a u or final
+every letter adjacent to a u is not unique
+every letter is a vowel or unique
+every u is a vowel
+every vowel is a vocalic letter
+more than one letter precedes a p
+more than one vowel follows a consonant
+some vowel is capitalized
+some vowels are capitalized
+every p immediately follows a glide that is unique
+more than one capitalized letter is capital
+letter five equals letter two exclusively or there is a fricative
+at least one i is adjacent to letter five
+a p is adjacent to letter four and immediately follows a i
+all consonants that letter four is adjacent to follow at least one e
+no odd glides that letter five precedes are voiced or follow a u
+only even vowels that are adjacent to odd consonants follow letter three
+some glide that letter four follows is unvoiced and capitalized or is final
 every odd letter is equal
 only letter one is capitalized
 at least one vowel is repeated
@@ -132,28 +139,23 @@ the final letter is not unique
 at least one letter is a glide
 letter six is a b
 there is a capital letter adjacent to letter two
-a u is a vowel
-there is a vowel that is a u or final
-every letter adjacent to a u is not unique
-every letter is a vowel or unique
-every u is a vowel
-every vowel is a vocalic letter
-more than one letter precedes a p
-more than one vowel follows a consonant
-some vowel is capitalized
-some vowels are capitalized
-every p immediately follows a glide that is unique
-more than one capitalized letter is capital
-letter five equals letter two exclusively or there is a fricative
-at least one i is adjacent to letter five
-a p is adjacent to letter four and immediately follows a i
-all consonants that letter four is adjacent to follow at least one e
-no odd glides that letter five precedes are voiced or follow a u
-only even vowels that are adjacent to odd consonants follow letter three
-some glide that letter four follows is unvoiced and capitalized or is final
-the consonant that follows a vowel is capitalized
-the vowel that precedes a consonant is lower case
-the letter that starts the word is a vowel
+some vowel that follows a vowel precedes a t that is adjacent to a vowel
+only two vowels follow a vowel that precedes a p precede a vowel that is adjacent to an o
+only two vowels that follow a vowel that precedes a p precedes a vowel adjacent to an o
+only two vowels follow a vowel that precedes a p that precedes a vowel adjacent to an o
+some vowel that a vowel follows precedes a t that is adjacent to a vowel
+some vowel follows a vowel that precedes a vowel adjacent to a t
+some vowel a vowel follows precedes a vowel adjacent to a t
+at least one vowel that follows a consonant follows a consonant that follows a p
+at least one vowel a consonant follows follows a consonant that follows a p
+at least one vowel follows a consonant that follows a consonant that follows a p
+at least one vowel a consonant follows follows a consonant that follows a p
+only two vowels that follow a vowel that precedes a p precede a vowel that adjacent to an o
+vowels occur one time
+consonants occur before vowels four times
+consonants that follow consonants occur one time
+consonants that precede vowels that precede vowels occur once
+the letter a occurs three times
 every vowel that follows letter three follows some consonant that follows some vowel
 every vowel that follows letter three follows every consonant that is capitalized
 the consonant that a vowel that letter five follows precedes is adjacent to a glide
@@ -173,21 +175,6 @@ no letter occurs more than three times
 glides occur no more than once
 letter three is adjacent to a vowel that occurs more than once
 every letter that occurs exactly twice is a consonant
-every letter that is adjacent to a consonant precedes some vowel that is capitalized
-some consonant that a vowel that a p is adjacent to precedes
-every vowel that a consonant that is lower case follows
-a consonant that a vowel that precedes p is adjacent to
-some vowel that is adjacent to a consonant follows every consonant that is capitalized
-every consonant that is adjacent to a vowel precedes a vowel that follows a consonant
-some letter that a consonant is adjacent to precedes every vowel that a consonant follows
-every consonant that a vowel is adjacent to follows a vowel that a consonant precedes
-some vowel that a consonant is adjacent to follows every letter that a consonant follows
-some consonant that is adjacent to a vowel that is capitalized
-every vowel that is adjacent to a consonant that is lower case
-some letter that is adjacent to a vowel that follows a consonant
-the letter that a vowel follows is capitalized
-the symbol that a consonant precedes is lower case
-the digit that a vowel precedes is even
 every vowel is capitalized
 two vowels are lower case
 letter one follows a vowel
@@ -228,9 +215,6 @@ no vowel is capitalized
 there are some consonants
 some vowels are capitalized
 every consonant is capitalized
-the vowel that a letter that is capitalized follows is odd
-the consonant that a symbol that is lower case precedes is unique
-the glide that a digit that is odd follows is vocalic
 every glide precedes letter five
 all fricatives are voiced
 at least one fricative that precedes letter two is capitalized
@@ -251,9 +235,6 @@ only mirrored letters are not unique and there is no unvoiced i
 all glides are unique and all consonants are capitalized
 a fricative that letter two precedes is penultimate and is consonantal or repeated
 every u that letter three is adjacent to is capitalized and final
-the letter that a symbol that a consonant precedes follows is capitalized
-the vowel that a digit that a vowel follows is even
-the symbol that a letter that a symbol precedes is unique
 no consonants are capitalized
 letter three is final
 exactly one glide is capitalized
@@ -387,7 +368,7 @@ there is some vowel that follows a glide
 at least one letter that follows letter three is unique
 every letter is unique
 no unique letter is a vowel
-some letter that precedes letter five is vocalic
+some vowel that precedes letter five is vocalic
 some letters are not vocalic
 the letter that immediately precedes letter four is letter three
 the vowel that precedes a consonant is not consonantal
@@ -460,7 +441,7 @@ letter four is final
 every vowel is mirrored
 letter one immediately follows a vowel
 every other letter is a vowel
-every consonant is voiced
+every consonant is unique
 no letters are vowels
 every consonant is capitalized
 letter four is not unique
@@ -473,12 +454,12 @@ some consonant is capitalized
 every vowel precedes a consonant
 every glide is not capitalized
 no vowel is final
-every consonant is surrounded by vowels
 every glide is in the second half
 every third letter is vocalic
-every consonant is unique
-two vowels are capitalized
+every consonant is surrounded by vowels
+every consonant is voiced
 every liquid is lower case
+two vowels are capitalized
 exactly two vowels are consonants
 every vowel is a glide
 exactly three consonants are vowels
@@ -641,7 +622,7 @@ some vowel is adjacent to letter two
 there is some consonant that is final
 no vowel is final and penultimate
 there is a vowel that is final and repeated
-exactly one glide precedes the penultimate letter
+exactly one glide immediately precedes the penultimate letter
 there is a vowel that is capitalized and repeated
 every vowel is unique 
 only letter three is vocalic
@@ -683,18 +664,6 @@ no glides that are odd follow more than one t or a capitalized voiced fricative
 letter three equals letter four exclusively or letter three equals letter two and letter two equals letter four
 all glides are odd and voiced and there are no letters that are a t or repeated
 some consonants immediately precede at least one glide or immediately precede some e
-some vowel that is adjacent to a consonant follows every vowel that is capitalized
-some consonant that a vowel that is capitalized precedes is mirrored
-a letter that a vowel that is centered is adjacent to follows a capital consonant
-every consonant that a glide that is capitalized is adjacent to is followed by a vowel
-every consonant that is adjacent to a vowel is followed by a capital letter
-a glide that is adjacent to a vowel precedes a consonant that is mirrored
-some vowel that a consonant is adjacent to is followed by another vowel
-every consonant that a vowel follows is preceded by a capital
-a letter that a glide is adjacent to is mirrored and capitalized
-some vowel that is adjacent to a consonant that is capitalized precedes a mirrored consonant
-a glide that is adjacent to a vowel that is even precedes every consonant
-every consonant that is adjacent to a vowel that is centered follows a glide
 the last letter follows a vowel
 there is exactly one vowel and one consonant
 the second letter is preceded by a consonant
@@ -763,6 +732,24 @@ there are at least two consonants
 some vowel is initial
 every vowel follows a glide
 no consonants are adjacent to a vowel
+the letter t which starts the string occurs twice
+the vowels that appear in uppercase occur once
+the letter s occurs four times in strings that have no vowels
+consonants that the letter g follows occur twice
+the letter r occurs once in strings that contain at least one digit
+letters that precede no uppercase vowels occur twice
+some consonant that is adjacent to a vowel follows every vowel that is adjacent to a consonant
+some consonant that some vowel that a digit precedes follows follows some vowel
+every vowel that some consonant that a vowel follows precedes precedes some consonant
+some consonant that every vowel surrounds follows some vowel
+every vowel that precedes a consonant follows some consonant that is adjacent to a vowel
+some letter that is uppercase precedes every vowel that precedes a consonant
+some vowel that a consonant follows precedes every consonant that a vowel follows
+every consonant that some vowel precedes follows some vowel that a consonant precedes
+some letter that a digit is adjacent to follows every digit that a letter is adjacent to
+some consonant that is adjacent to a vowel that is uppercase follows some vowel
+every vowel that follows a consonant that precedes a vowel precedes some consonant
+some letter that is adjacent to a consonant that is adjacent to a vowel precedes some consonant
 letter one equals letter three
 more than one letter is vocalic and is capitalized
 only letter two is vocalic
@@ -782,24 +769,6 @@ no glide that follows a vowel that follows all capitalized letters follows a p
 letter five is a consonant and follows more than one letter that is a e
 all glides are capital exclusively or some unique letters precede a e that is odd and capitalized
 only letter two is vocalic or immediately follows a centered even p
-some consonant that precedes a vowel follows every vowel that is adjacent to a vowel
-a consonant that a vowel that a p precedes follows precedes a letter
-a letter that a consonant that a vowel precedes follows follows a vowel
-a consonant that a vowel that a capital letter precedes precedes precedes a vowel
-every letter that is capitalized precedes a consonant that is adjacent to a vowel
-some letter that is lower case precedes a letter that is adjacent to a vowel
-a vowel that a consonant follows precedes every consonant that a vowel precedes
-a letter that a capital letter follows precedes a letter that a consonant is adjacent to
-every vowel that a consonant is adjacent to precedes a consonant that a vowel follows
-a letter that a consonant that is adjacent to a vowel follows precedes a vowel
-a vowel that a consonant that is capitalized precedes precedes every consonant
-every letter that a vowel that is lower case precedes follows a vowel
-consonants that follow the letter two occur twice
-vowels that precede the letter three occur once
-letters that precede the letter three occur twice
-letters that the letter three follows occur once
-consonants that the letter two precedes occur twice
-vowels that the letter three follows occur once
 some consonant that precedes a vowel follows every vowel that is adjacent to a consonant
 a consonant that some vowel that a consonant precedes follows precedes a vowel
 some vowel that every consonant that a vowel follows is adjacent to precedes a consonant
@@ -906,6 +875,18 @@ a consonant that a vowel is adjacent to precedes a consonant
 some vowel that is adjacent to a consonant that is capitalized follows a consonant
 every consonant that is adjacent to a vowel that is vocalic precedes a vowel
 a consonant that is adjacent to a letter that is a vowel follows a vowel
+some consonant that follows a vowel is adjacent to every vowel that is capitalized
+some consonant that a vowel that is capitalized precedes is adjacent to a vowel
+each letter that a consonant that is adjacent to a vowel follows is capitalized
+a vowel that a consonant that precedes a vowel follows is adjacent to a consonant
+a vowel that is adjacent to a consonant precedes each consonant that is lowercase
+each letter that is adjacent to a vowel follows a letter that is a consonant
+some consonant that a vowel is adjacent to follows every letter that a consonant precedes
+every vowel that a consonant follows is adjacent to a letter that a vowel follows
+each letter that a consonant is adjacent to precedes some letter that a vowel is adjacent to
+some consonant that is adjacent to a vowel that is capitalized follows a letter
+a vowel that is adjacent to a consonant that is lowercase precedes every consonant
+each letter that is adjacent to a letter that is a vowel is adjacent to a consonant
 some letter that is adjacent to a consonant is repeated and some letter that is capitalized is final
 a consonant that a vowel that a p is adjacent to follows is capitalized
 a vowel that a letter that follows a t precedes is final
@@ -937,16 +918,15 @@ only one consonant is capitalized
 some vowel is repeated
 letter two is an n
 every consonant follows letter one
-there are exactly two vowels in the second half
-every letter is a glide except for letter one
 there is a glide and every vowel is capitalized
+there are exactly two vowels in the second half
 some vowel is a glide
 every vowel precedes every consonant
 a vowel immediately precedes t
 every letter is a vowel
 every letter in the second half is alphabetical
 every plosive is not a vowel
-the middle letter is funny
+every letter is a glide except for letter one
 some vowel that is adjacent to a p precedes every consonant that is adjacent to a vowel
 every consonant that some vowel that a p is adjacent to follows is adjacent to a t
 a vowel that a consonant that follows an a is adjacent to precedes every glide
@@ -978,12 +958,12 @@ consonants that follow a consonant occur three times
 the letter e occurs zero times
 vowels that glides precede occur two times
 plosives that are adjacent to a plosive occur one time
-every consonant in the second half is capitalized
+every consonant in the second part is capitalized
 all but one consonant is capitalized
 every vowel is unique
 some vowel is repeated
 at most three consonants are capitalized
-letter three is a capital or is a vowel
+letter three is a consonant or is a vowel
 every vowel is lower case
 more than one vowel is capitalized
 every consonant except letter three is capitalized

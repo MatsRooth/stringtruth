@@ -1,4 +1,8 @@
 # stringtruth
+
+Start with [student installation and setup](STUDENT_SETUP.md) for the grammar
+converter, language model tools, and optional speech decoder.
+
 This is a benchmark for sentences about strings. The file `benchmark/cl23.txt` has tuples like
 
 ```
@@ -64,3 +68,30 @@ Memory requirements: 15.01 GB (14318 MiB).
 
 ## Data from 2021 and 2018
 `cl/21` has a draft of data from the Spring 2021 edition of Computational Linguistics I.  There are 370 sentences, with circa five truth value judgments per sentence.  Data from 2018 are coming up.
+
+## Grammar-based language model project
+
+[`incorporation/FEATURE_CFG.md`](incorporation/FEATURE_CFG.md) documents the
+FCFG-to-CFG converter, example grammar, finite feature schemas, and parsing checks
+copied from `CL26/dev/incorporation`. The converter removes semantic features
+and expands syntactic feature values into ordinary CFG nonterminals.
+
+From the repository root:
+
+```sh
+python -m pip install -r incorporation/requirements.txt
+cd incorporation
+python feature_cfg.py grammar/ps6_grammar_25.fcfg \
+  --types grammar/ps6_grammar_25.types.json \
+  -o grammar/ps6_grammar_25.cfg
+python -m unittest discover -v
+```
+
+For the language model project, implement sentence generation from the resulting
+CFG, estimate an n-gram model from the generated sentences, and repeat the
+Problem Set 6b end-to-end assessment. Sentence generation is left for the project
+team to implement. See the converter documentation for feature restrictions and
+expansion limits.
+
+See [language model training](script/LANGUAGE_MODEL.md) for the benchmark corpus
+and for training a KenLM model from CFG-generated sentences.
