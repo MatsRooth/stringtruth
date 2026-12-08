@@ -1,16 +1,17 @@
 {
   "name": "stringtruth-reference-trigram",
   "order": 3,
-  "training_scope": "All active reference transcripts from benchmark/21, benchmark/23, benchmark/25; unmatched excluded. In-sample reference LM, not a held-out evaluation.",
-  "sentences": 1000,
+  "training_scope": "All active reference transcripts from benchmark/21, benchmark/23, benchmark/25, benchmark/26; unmatched excluded. In-sample reference LM, not a held-out evaluation.",
+  "sentences": 1440,
   "files": {
     "benchmark/21/text": "39304ca4d8f95d3ce48b6859ea27338e9b7731c6c8d32e6af72760ad2e7feb1f",
-    "benchmark/23/text": "422c2788888af81730f7db98465f1a88ea98d70c549567fa8c9401532315da65",
+    "benchmark/23/text": "c895a1c9fc270fa1e2ab71e0e58ebee8d1a6fe3e5ea4c95912d514fafda29f72",
     "benchmark/25/text": "fd2304ec45c93b97e631ab9359091a36b3b4d11c96df0689259b64c224cd84db",
-    "build/asr/lm_sentences.txt": "7a6c4133b1b5c4918639ed1421c4a5f8a4f30496fc943359081753c7ce5ac635",
-    "build/asr/lexicon-reference.txt": "5582a81c2e1abeaa1eb52cce3b1574a2f0c51dc8f6752b511582a61462b323bf",
+    "benchmark/26/text": "b712d7797f2863c599d33fd3a1d7f65b5d13f37a9381bd2899213cb9139c8b8b",
+    "build/asr/lm_sentences.txt": "a6342222731cbe55015f199a49070235813d5d71b6d5feddd57290faf85f0693",
+    "build/asr/lexicon-reference.txt": "4d25524642f7b028c1c890a7ba8d936c132f2b2ade35435869e7b83ffa89b371",
     "build/asr/tokens.txt": "38ded344dc2c72d2eed17e4a6162cf5c0ee5afc781f61ee8d64ab0fa45e32451",
-    "build/asr/stringtruth-reference-trigram.arpa": "f627ec6f4e18044c4fd70b6f475c8883799fa65bcc402213700046e573b89ea8",
-    "build/asr/stringtruth-reference-trigram.binary": "a6e7b43113a4015286a6915530f5d4a04d0ae0b8ef602d2add4362f6898ba008"
+    "build/asr/stringtruth-reference-trigram.arpa": "8ee387e75e4bce0f23eae67dabb06895254fb69230b8a00c4911aefada71d31b",
+    "build/asr/stringtruth-reference-trigram.binary": "aa230dc51241c8a41f9fc5c67d1561569472e2cbe2c8e5ca8d247f499ede254e"
   }
 }

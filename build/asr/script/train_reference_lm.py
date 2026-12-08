@@ -20,14 +20,15 @@ def main():
         ''.join(w + ' ' + ' '.join(w.upper()) + '\n' for w in words))
     subprocess.run(['bash', 'script/train_lm.sh', 'build/asr/lm_sentences.txt',
                     f'build/asr/{name}', '3'], cwd=root, check=True)
-    files = [root / 'benchmark' / y / 'text' for y in ('21', '23', '25')]
+    sources = sorted((root / 'benchmark').glob('[0-9][0-9]/text'))
+    files = list(sources)
     files += [output / n for n in ('lm_sentences.txt', 'lexicon-reference.txt',
               'tokens.txt', f'{name}.arpa', f'{name}.binary')]
     metadata = {
         'name': name, 'order': 3,
-        'training_scope': 'All active reference transcripts from benchmark/21, '
-            'benchmark/23, benchmark/25; unmatched excluded. In-sample reference '
-            'LM, not a held-out evaluation.',
+        'training_scope': 'All active reference transcripts from ' +
+            ', '.join(f.parent.relative_to(root).as_posix() for f in sources) +
+            '; unmatched excluded. In-sample reference LM, not a held-out evaluation.',
         'sentences': len((output / 'lm_sentences.txt').read_text().splitlines()),
         'files': {f.relative_to(root).as_posix(): hashlib.sha256(f.read_bytes()).hexdigest()
                   for f in files},

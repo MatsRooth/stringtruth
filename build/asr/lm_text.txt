@@ -1,10 +1,11 @@
+aidan26-ps2b no vowel that every consonant that precedes some vowel follows is capitalized
 aiden-a-1 at least one vowel is capitalized
 aiden-a-10 there is exactly one t
 aiden-a-2 some vowel is not capitalized
 aiden-a-3 every glide precedes a vowel
 aiden-a-4 the letter that precedes letter five is a vowel
 aiden-a-5 letter three is unique
-aiden-a-six the penultimate letter is not a vowel
+aiden-a-6 the penultimate letter is not a vowel
 aiden-a-7 no consonant is unique
 aiden-a-8 there is at least one glide
 aiden-a-9 only letter two is unique
@@ -18,6 +19,25 @@ aiden-c-2 every vocalic even letter that precedes some vowel is a i and immediat
 aiden-c-3 some mirrored vowels are adjacent to letter four and precede at least one consonant that is a glide or voiced
 aiden-c-4 at least one vocalic letter that is a not capital vowel is initial
 aiden-c-5 some letter follows not every vowel and not every vowel follows some letter
+ailan26-b-1 every consonant that precedes letter four is capitalized
+ailan26-b-2 letter six is a consonant that immediately follows a vowel
+ailan26-b-3 every consonant that follows the e is capitalized
+ailan26-b-4 some consonant that precedes the a is capitalized
+ailan26-ps2b every p that follows some t precedes some k that follows some e
+aj626-b-1 every letter that precedes letter six is a consonant
+aj626-b-2 letter three is a vowel that is capitalized
+aj626-b-3 the vowel that immediately follows a b is capitalized
+aj626-b-4 the consonant that is adjacent to an o is a t
+alder-p-1 every consonant that a vowel precedes follows it immediately
+alder-p-10 no capitalized vowel that precedes a capitalized consonant precedes it immediately
+alder-p-2 no vowel that precedes a consonant precedes it immediately
+alder-p-3 each consonant that follows a vowel is adjacent to it
+alder-p-4 every vowel that follows a consonant that is capitalized follows it immediately
+alder-p-5 every vowel that precedes a consonant that is capitalized precedes it immediately
+alder-p-6 if a vowel is capitalized then it precedes a consonant
+alder-p-7 every vowel that precedes a consonant precedes it immediately or is capitalized
+alder-p-8 every capitalized consonant that follows a vowel follows it immediately
+alder-p-9 every vowel that precedes a consonant precedes it immediately and no consonant is capitalized
 alex-a-1 every vowel that follows some consonant precedes some consonant that follows letter five
 alex-c-1 every consonant that is preceded by a vowel is adjacent to a letter that is capitalized
 alex-c-10 there is at least one r that a vowel that some p is adjacent to precedes
@@ -27,7 +47,7 @@ alex-c-2 some glide that is followed by x precedes a letter that is adjacent to 
 alex-c-3 all vowels that are adjacent to a voiced letter follow a letter that occurs four times
 alex-c-4 an unvoiced letter that follows a voiced letter that follows a t occurs exactly once
 alex-c-5 there is a letter that follows a glide that precedes letter five
-alex-c-six a glide that is adjacent to an unvoiced consonant that letter six is adjacent to is capitalized
+alex-c-6 a glide that is adjacent to an unvoiced consonant that letter six is adjacent to is capitalized
 alex-c-7 an unvoiced letter that a glide follows is adjacent to a letter that letter two precedes
 alex-c-8 every letter that a glide follows precedes a consonant that more than one t is adjacent to
 alex-c-9 more than one capital that an x precedes is adjacent to a consonant that the fourth letter follows
@@ -36,7 +56,7 @@ alex-d-2 a vowel that the letter x is adjacent to occurs twice
 alex-d-3 consonants that occur once precede a vowel that occurs twice
 alex-d-4 consonants that occur once are adjacent to letter three
 alex-d-5 letter three is adjacent to a letter that occurs four times
-alex-d-six a letter that letter two precedes occurs twice
+alex-d-6 a letter that letter two precedes occurs twice
 anna_a_1 there are two vowels
 anna_a_10 some vowels are capitalized or no consonant is capitalized
 anna_a_2 most consonants are capitalized
@@ -47,13 +67,33 @@ anna_a_6 there is no vowel
 anna_a_7 there are some vowels
 anna_a_8 a vowel is capitalized
 anna_a_9 some vowels are not capitalized
+ant126-b-1 all vowels precede letter eight
+ant126-b-2 all consonants following letter two are capitalized
+ant126-b-3 the first e following t precedes letter six
+ant126-b-4 the vowel that is two letters before t is not capitalized
+ant126-ps2b no vowel that is capitalized that some consonant follows follows some t
+aoshiro26-b-1 a vowel that follows a consonant follows letter four
+aoshiro26-b-2 some odd letter that follows letter two is an e
+aoshiro26-b-3 the consonant that immediately follows the t is an h
+aoshiro26-b-4 some vowel that precedes the r is an a
+aoshiro26-p-1 there is one vowel between the first letter and the last letter
+aoshiro26-p-10 every consonant is between the first vowel and the last vowel
+aoshiro26-p-2 there is no vowel between the first consonant and the last consonant
+aoshiro26-p-3 at most two letters are between the first vowel and the second vowel
+aoshiro26-p-4 at least one consonant is between the second vowel and the last vowel
+aoshiro26-p-5 no consonants are between the first vowel and the last vowel
+aoshiro26-p-6 there are three letters between the first consonant and the second consonant
+aoshiro26-p-7 there are not two vowels between the first letter and the last letter
+aoshiro26-p-8 at most one consonant is between the first letter and the fourth letter
+aoshiro26-p-9 the first vowel is between the first letter and the third letter
+aoshiro26-ps2b some consonant that follows some vowel that follows some consonant follows letter one
 arya-a-1 some unique letter is capitalized
 arya-a-10 all mirrored letters are not capitalized
 arya-a-2 there is at least one vowel
 arya-a-3 more than one p is mirrored
 arya-a-4 every even letter is a vowel
 arya-a-5 letter three follows some unique consonant
-arya-a-six only letter two immediately precedes a vowel
+arya-a-6 only letter two immediately precedes a vowel
 arya-a-7 every penultimate letter is a vowel
 arya-a-8 there is some glide that follows letter two
 arya-a-9 no unique vowel is centered
@@ -73,7 +113,7 @@ asher-a-2 every consonant is penultimate or consonantal
 asher-a-3 every vowel is unique and final
 asher-a-4 letter one is unique
 asher-a-5 letter one is unvoiced or vocalic
-asher-a-six letter two is centered or repeated 
+asher-a-6 letter two is centered or repeated
 asher-a-7 more than one vowel is capital
 asher-a-8 no consonant immediately follows vowels
 asher-a-9 some vowel equals letter one
@@ -90,7 +130,7 @@ august-c-2 a fricative that is adjacent to a q that is adjacent to letter three 
 august-c-3 no vowel that follows a plosive that is unvoiced is capitalized
 august-c-4 a fricative that precedes a vowel that q follows is capitalized
 august-c-5 at least one glide that follows a q that precedes letter six is a y
-august-c-six more than one vowel that is adjacent to a glide that follows letter two is a e
+august-c-6 more than one vowel that is adjacent to a glide that follows letter two is a e
 august-c-7 no glide that a voiced plosive that follows letter three follows is capitalized
 august-c-8 some fricative that a capitalized vowel that is adjacent to letter two is adjacent to is voiced
 august-c-9 all alphabetical letters that a vowel that is not capitalized follows are unvoiced
@@ -99,14 +139,14 @@ august-d-2 a capitalized vowel occurs once and follows a consonant
 august-d-3 no letter t precedes letter six or occurs three times
 august-d-4 some glide follows a vowel and occurs twice
 august-d-5 all vowels occur once and precede capitalized consonants
-august-d-six the letter p occurs once and is adjacent to letter two
+august-d-6 the letter p occurs once and is adjacent to letter two
 ava-a-1 a u is a vowel
 ava-a-10 there is a vowel that is a u or final
 ava-a-2 every letter adjacent to a u is not unique
 ava-a-3 every letter is a vowel or unique
 ava-a-4 every u is a vowel
 ava-a-5 every vowel is a vocalic letter
-ava-a-six more than one letter precedes a p
+ava-a-6 more than one letter precedes a p
 ava-a-7 more than one vowel follows a consonant
 ava-a-8 some vowel is capitalized
 ava-a-9 some vowels are capitalized
@@ -119,26 +159,31 @@ ava-c-1 all consonants that letter four is adjacent to follow at least one e
 ava-c-2 no odd glides that letter five precedes are voiced or follow a u
 ava-c-3 only even vowels that are adjacent to odd consonants follow letter three
 ava-c-5 some glide that letter four follows is unvoiced and capitalized or is final
-ava_b_1 every odd letter is equal
-ava_b_10 only letter one is capitalized
-ava_b_2 at least one vowel is repeated
-ava_b_3 no vowels are final
-ava_b_4 letter three is centered and vocalic
-ava_b_5 more than one letter is capitalized
-ava_b_6 every glide follows a consonant
-ava_b_7 the last letter is a glide
-ava_b_8 the letter a is mirrored
-ava_b_9 every letter is equal
-ava_c_1 a consonant immediately follows all vowels
-ava_c_10 the initial letter is mirrored
-ava_c_2 there are some vowels and some consonants
-ava_c_3 there is an l and a t
-ava_c_4 all consonants are final
-ava_c_5 every even letter is a vowel
-ava_c_6 the final letter is not unique
-ava_c_7 at least one letter is a glide
-ava_c_8 letter six is a b
-ava_c_9 there is a capital letter adjacent to letter two
+avah_b_1 every odd letter is equal
+avah_b_10 only letter one is capitalized
+avah_b_2 at least one vowel is repeated
+avah_b_3 no vowels are final
+avah_b_4 letter three is centered and vocalic
+avah_b_5 more than one letter is capitalized
+avah_b_6 every glide follows a consonant
+avah_b_7 the last letter is a glide
+avah_b_8 the letter a is mirrored
+avah_b_9 every letter is equal
+avah_c_1 a consonant immediately follows all vowels
+avah_c_10 the initial letter is mirrored
+avah_c_2 there are some vowels and some consonants
+avah_c_3 there is an l and a t
+avah_c_4 all consonants are final
+avah_c_5 every even letter is a vowel
+avah_c_6 the final letter is not unique
+avah_c_7 at least one letter is a glide
+avah_c_8 letter six is a b
+avah_c_9 there is a capital letter adjacent to letter two
+avni-b-1 some vowel that immediately follows letter five is capitalized
+avni-b-2 some consonant that immediately precedes letter four is capitalized
+avni-b-3 some vowel that is adjacent to the t is capitalized
+avni-b-4 some consonant that immediately follows the a is capitalised
+avni26-ps2b some consonant that every vowel precedes follows no vowel that follows letter two
 ax38-c-1 some vowel that follows a vowel precedes a t that is adjacent to a vowel
 ax38-c-10 only two vowels follow a vowel that precedes a p precede a vowel that is adjacent to an o
 ax38-c-11 only two vowels that follow a vowel that precedes a p precedes a vowel adjacent to an o
@@ -147,7 +192,7 @@ ax38-c-2 some vowel that a vowel follows precedes a t that is adjacent to a vowe
 ax38-c-3 some vowel follows a vowel that precedes a vowel adjacent to a t
 ax38-c-4 some vowel a vowel follows precedes a vowel adjacent to a t
 ax38-c-5 at least one vowel that follows a consonant follows a consonant that follows a p
-ax38-c-six at least one vowel a consonant follows follows a consonant that follows a p
+ax38-c-6 at least one vowel a consonant follows follows a consonant that follows a p
 ax38-c-7 at least one vowel follows a consonant that follows a consonant that follows a p
 ax38-c-8 at least one vowel a consonant follows follows a consonant that follows a p
 ax38-c-9 only two vowels that follow a vowel that precedes a p precede a vowel that adjacent to an o
@@ -156,6 +201,40 @@ ax38-d-2 consonants occur before vowels four times
 ax38-d-3 consonants that follow consonants occur one time
 ax38-d-4 consonants that precede vowels that precede vowels occur once
 ax38-d-5 the letter a occurs three times
+bar234-b-1 the fifth letter is a consonant
+bar234-b-2 the fourth letter comes before a vowel
+bar234-b-3 the vowel that comes before a consonant is the first letter
+bar234-b-4 the consonant is the last letter of the string
+basalt-p-1 there are more capitalized letters than letters that are not capitalized
+basalt-p-10 more consonants than vowels precede a vowel that immediately precedes letter five
+basalt-p-2 there are fewer odd consonants than even consonants
+basalt-p-3 more fricatives than glides immediately follow a vowel
+basalt-p-4 fewer repeated vowels than unique consonants precede letter four
+basalt-p-5 more vowels than consonants immediately follow some u
+basalt-p-6 there are fewer capitalized consonants that precede some e than vowels that follow some e
+basalt-p-7 there are more vowels that precede every u than consonants that follow every u
+basalt-p-8 more unique consonants than repeated vowels follow letter three
+basalt-p-9 there are fewer odd vowels that follow letter four than even consonants that precede letter five
+birch-p-1 letter four is within two positions of a t
+birch-p-10 not every i is within one position of a p or a t
+birch-p-2 a t is within one position of letter two
+birch-p-3 no t is within one position of letter three
+birch-p-4 all consonants are within two positions of a vowel
+birch-p-5 every vowel that follows a k is within three positions of a p
+birch-p-6 no letter that is voiced is within two positions of a k
+birch-p-7 letter three is within two positions of a t and letter four is within one position of a capitalized letter
+birch-p-8 letter one is a vowel that letter two is within one position of
+birch-p-9 only letter two is within one position of a k
+bracken-p-1 the vowel that is capitalized follows letter two
+bracken-p-10 a unique consonant follows every vowel that is adjacent to the fricative
+bracken-p-2 the letter that follows the a is a fricative
+bracken-p-3 letter two is the consonant
+bracken-p-4 the consonant that the letter that is capitalized follows is penultimate
+bracken-p-5 every consonant is adjacent to the vowel that follows letter three
+bracken-p-6 there is a vowel that is adjacent to the capitalized consonant
+bracken-p-7 at least one glide follows the consonant that is adjacent to letter two
+bracken-p-8 all consonants that are repeated are adjacent to the letter that is capitalized
+bracken-p-9 the repeated consonant follows the unique vowel
 carissa-a-1 every vowel that follows letter three follows some consonant that follows some vowel
 carissa-c-1 every vowel that follows letter three follows every consonant that is capitalized
 carissa-c-10 the consonant that a vowel that letter five follows precedes is adjacent to a glide
@@ -165,7 +244,7 @@ carissa-c-2 at least one letter that is a glide is adjacent to a consonant that 
 carissa-c-3 no consonant that is capitalized precedes a vowel that is capitalized
 carissa-c-4 at least one letter that is a vowel that precedes letter five follows letter two
 carissa-c-5 there is no glide that is adjacent to a consonant that precedes a vowel
-carissa-c-six there are more than one consonant that is adjacent to a vowel that follows letter three
+carissa-c-6 there are more than one consonant that is adjacent to a vowel that follows letter three
 carissa-c-7 some letter that a consonant precedes is a letter that letter four is adjacent to
 carissa-c-8 the glide that letter four follows precedes a consonant that a vowel follows
 carissa-c-9 no vowel that a vowel is adjacent to is a vowel that a consonant precedes
@@ -174,7 +253,17 @@ carissa-d-2 the letter v occurs exactly twice and the letter k occurs exactly on
 carissa-d-3 no letter occurs more than three times
 carissa-d-4 glides occur no more than once
 carissa-d-5 letter three is adjacent to a vowel that occurs more than once
-carissa-d-six every letter that occurs exactly twice is a consonant
+carissa-d-6 every letter that occurs exactly twice is a consonant
+cedar-p-1 letter two alphabetically follows letter three
+cedar-p-10 every capitalized consonant is in alphabetical order
+cedar-p-2 letter two alphabetically precedes every letter that follows letter three
+cedar-p-3 letter three alphabetically follows every vowel
+cedar-p-4 letter two alphabetically follows adjacent letters
+cedar-p-5 every letter that follows letter two is in alphabetical order
+cedar-p-6 every vowel is in reverse alphabetical order
+cedar-p-7 every consonant that precedes letter five is in reverse alphabetical order
+cedar-p-8 every vowel is that is adjacent to letter three is in alphabetical order
+cedar-p-9 letter three is in alphabetical order
 chris_a_1 every vowel is capitalized
 chris_a_10 two vowels are lower case
 chris_a_2 letter one follows a vowel
@@ -195,6 +284,48 @@ chris_b_6 vowels are odd
 chris_b_7 all consonants are initial
 chris_b_8 at least one consonant is a t
 chris_b_9 no vowel is a
+cinder-p-1 every second vowel is the same as the first vowel
+cinder-p-10 the second letter from the right is capitalized
+cinder-p-2 every second vowel is an a
+cinder-p-3 every second capitalized letter is a vowel
+cinder-p-4 every third letter is a consonant
+cinder-p-5 every second consonant immediately precedes a vowel
+cinder-p-6 every second vowel precedes every capitalized consonant
+cinder-p-7 every second t is capitalized
+cinder-p-8 every second lowercase letter is a vowel
+cinder-p-9 every third vowel immediately follows a consonant
+clover-p-1 all letters that follow a capitalized vowel immediately follow it
+clover-p-10 there is a letter that precedes a unique consonant and precedes it immediately
+clover-p-2 every unique consonant that precedes a repeated vowel immediately precedes it
+clover-p-3 at least one vowel that precedes a consonant is not adjacent to it
+clover-p-4 every capitalized vowel that precedes a consonant that is final precedes it immediately
+clover-p-5 no consonant that follows a vowel that is initial immediately follows it
+clover-p-6 every letter that precedes a vowel that precedes a consonant precedes it immediately
+clover-p-7 no letter that follows a unique vowel and is capitalized follows it immediately
+clover-p-8 at least one consonant that follows a capitalized vowel immediately follows it
+clover-p-9 every letter that is not final and precedes a unique vowel precedes it immediately
+coco-p-1 every vowel is adjacent to a consonant that precedes it
+coco-p-10 some unvoiced consonant that is not capitalized is adjacent to every vowel that follows it
+coco-p-2 some capitalized letter is adjacent to every vowel that precedes it
+coco-p-3 every consonant that is capitalized precedes a vowel that is adjacent to it
+coco-p-4 some vowel follows a consonant that it is adjacent to
+coco-p-5 every e precedes a consonant that is adjacent to it
+coco-p-6 at least one consonant precedes a vowel that follows a capitalized letter that is adjacent to it
+coco-p-7 no vowel is adjacent to a voiced consonant that follows it
+coco-p-8 every consonant is capitalized and is adjacent to a vowel that follows it
+coco-p-9 more than one vowel is adjacent to a consonant that follows it
+coco26-ps2b some vowel that every consonant that letter three follows precedes follows every consonant
+coral-p-1 some capitalized letter that follows letter one alphabetically precedes letter one
+coral-p-10 vowels that are adjacent to consonants are not in alphabetical order
+coral-p-2 every even letter is in reverse alphabetical order
+coral-p-3 some odd letter that is unique alphabetically follows some even letter that is unique
+coral-p-4 no letters that follow letter two are in alphabetical order
+coral-p-5 no letter that is vocalic alphabetically precedes letter one
+coral-p-6 no letter that every consonant precedes alphabetically precedes letter three
+coral-p-7 there is a letter that alphabetically precedes every letter that follows letter two
+coral-p-8 all capitalized letters are in reverse alphabetical order
+coral-p-9 all letters that are consonants alphabetically follow letter one
+cube26-ps2b some vowel that follows some vowel that follows every consonant follows letter three
 cyz_a_1 there is exactly one vowel
 cyz_a_10 there is exactly one consonant that follows a vowel and is capitalized
 cyz_a_2 every vowel is adjacent to a consonant
@@ -215,13 +346,33 @@ cyz_b_6 no vowel is capitalized
 cyz_b_7 there are some consonants
 cyz_b_8 some vowels are capitalized
 cyz_b_9 every consonant is capitalized
+don26-b-1 letter three is a consonant that is followed by a vowel
+don26-b-2 some letter that is before letter seven is a capital a
+don26-b-3 a consonant that is adjacent to the a is capitalized
+don26-b-4 the capital letter is a vowel that follows a consonant
+don26-ps2b every consonant that no t precedes follows a vowel that every p follows
+dune-p-1 there are more vowels than consonants
+dune-p-10 more vowels than consonants follow a consonant that immediately precedes letter five
+dune-p-2 there are fewer glides than fricatives
+dune-p-3 there are more capitalized consonants than capitalized vowels
+dune-p-4 more consonants than vowels precede letter four
+dune-p-5 fewer vowels than consonants immediately follow some e
+dune-p-6 there are more vowels that follow some u than consonants that follow some u
+dune-p-7 there are fewer consonants that precede every u than vowels that follow some e
+dune-p-8 more repeated consonants than unique vowels are capitalized
+dune-p-9 there are fewer capitalized vowels that precede letter five than consonants that follow letter two
+eee26-b-1 every e that is capitalized follows letter three
+eee26-b-2 some k that some vowel immediately follows precedes letter five
+eee26-b-3 every vowel that is capitalized follows the k
+eee26-b-4 no consonant that follows the vowel precedes some t
+eee26-ps2b some k that some vowel that is capitalized follows precedes every i
 eero-a-1 every glide precedes letter five
 eero-a-10 all fricatives are voiced
 eero-a-2 at least one fricative that precedes letter two is capitalized
 eero-a-3 a glide is unique
 eero-a-4 every vowel is repeated
 eero-a-5 at least one consonant is not capitalized
-eero-a-six all fricatives precede letter three
+eero-a-6 all fricatives precede letter three
 eero-a-7 letter five follows letter four
 eero-a-8 more than one fricative is voiced
 eero-a-9 no vowel immediately follows a consonant
@@ -235,11 +386,21 @@ eero-c-2 only mirrored letters are not unique and there is no unvoiced i
 eero-c-3 all glides are unique and all consonants are capitalized
 eero-c-4 a fricative that letter two precedes is penultimate and is consonantal or repeated
 eero-c-5 every u that letter three is adjacent to is capitalized and final
+elm-p-1 every third letter is capitalized
+elm-p-10 every fourth letter is a p
+elm-p-2 every second vowel is followed by a d
+elm-p-3 every fourth letter is a vowel
+elm-p-4 every third letter is capitalized
+elm-p-5 every second letter is a consonant
+elm-p-6 every third letter is a vowel
+elm-p-7 every fourth consonant is followed by an a
+elm-p-8 every third capitalized letter is a vowel
+elm-p-9 every second consonant is capitalized
 emily_a_1 no consonants are capitalized
 emily_a_10 letter three is final
 emily_a_2 exactly one glide is capitalized
 emily_a_3 letter two is consonantal
-emily_a_4 every vowel precedes letter three 
+emily_a_4 every vowel precedes letter three
 emily_a_5 no glide follows letter three
 emily_a_6 some consonant is capitalized
 emily_a_7 there are exactly three consonants
@@ -253,7 +414,7 @@ eric-a-2 a consonant that follows a vowel that is adjacent to a consonant is rep
 eric-a-3 a vowel that is adjacent to a consonant that follows a vowel is capitalized
 eric-a-4 a consonant that a vowel that is adjacent to a consonant follows is letter three
 eric-a-5 a vowel that precedes a consonant that is mirrored is adjacent to a vowel
-eric-a-six a consonant that follows a vowel that follows a capital letter is penultimate
+eric-a-6 a consonant that follows a vowel that follows a capital letter is penultimate
 eric-a-7 a vowel that a capital letter follows that precedes a consonant is capitalized
 eric-a-8 a consonant that follows a vowel that is adjacent to letter two is penultimate
 eric-a-9 a vowel that a consonant is adjacent to that follows a vowel is repeated
@@ -263,7 +424,7 @@ evelyn-a-2 all consonants are glides
 evelyn-a-3 only letter one is capitalized
 evelyn-a-4 some vowel is repeated
 evelyn-a-5 every letter that follows a consonant is vocalic
-evelyn-a-six no fricative precedes any vowels
+evelyn-a-6 no fricative precedes any vowels
 evelyn-a-7 every vowel is adjacent to a vowel
 evelyn-a-8 more than one letter is vocalic and is adjacent to letter three
 evelyn-a-9 every capital letter is unique
@@ -282,7 +443,7 @@ ezra-a-2 no consonant is adjacent to a glide
 ezra-a-3 there are exactly two vowels that precede a fricative
 ezra-a-4 there are no vowels that are adjacent to letter three
 ezra-a-5 letter one equals letter four
-ezra-a-six some repeated vowel precedes letter three
+ezra-a-6 some repeated vowel precedes letter three
 ezra-a-7 there is a consonant that is penultimate and follows a vowel
 ezra-a-8 only letter two is a vowel and adjacent to a consonant
 ezra-a-9 no vowels follow a glide
@@ -295,6 +456,26 @@ ezra-c-2 letter five equals letter three and all consonants are a p or voiced
 ezra-c-3 a consonantal fricative is final and a initial letter is not penultimate
 ezra-c-4 every e and no p are voiced and there is a e that immediately follows every consonant
 ezra-c-5 all vowels are adjacent to capital glides and letter four equals letter two
+fern-p-1 there is a vowel within two positions of letter three
+fern-p-10 every vowel that is within two positions of a consonant precedes some t that is within one position of letter five
+fern-p-2 every consonant that precedes a vowel is within one position of a t
+fern-p-3 letter five is within three positions of a t exclusively or letter two is capitalized
+fern-p-4 no vowel that letter four follows is within two positions of a p
+fern-p-5 some consonant is within one position of letter one and is not capitalized
+fern-p-6 every t that is within two positions of a vowel is capitalized
+fern-p-7 there is no k that is within two positions of a p
+fern-p-8 every vowel that is within one position of a consonant that follows letter two is capitalized
+fern-p-9 a vowel is within one position of letter four exclusively or a consonant is within two positions of letter one
+flint-p-1 the word has exactly three vowels
+flint-p-10 the word has exactly two consonants that follow letter one and precede at least one capital vowel
+flint-p-2 there are at most two capital consonants
+flint-p-3 at least two vowels follow letter three
+flint-p-4 the word has two to four letters that are not capitalized
+flint-p-5 exactly two consonants precede letter five
+flint-p-6 letter three follows at least one capital vowel
+flint-p-7 there are one to three vowels that follow letter two and precede letter seven
+flint-p-8 the word has at most three consonants that are adjacent to a vowel
+flint-p-9 at least two capital letters precede exactly one vowel
 gavi_a_1 letter two is a vowel
 gavi_a_10 three vowels precede letter one
 gavi_a_2 all vowels are capitalized
@@ -306,7 +487,7 @@ gavi_a_7 two consonants precede letter four
 gavi_a_8 every nasal is capitalized
 gavi_a_9 letter one and letter three are the same
 gavi_b_1 letter four is final
-gavi_b_10 there are some vowels or some glides 
+gavi_b_10 there are some vowels or some glides
 gavi_b_2 some vowels that are capitalized precede letter two
 gavi_b_3 letter three is penultimate
 gavi_b_4 there are more than one consonants
@@ -315,6 +496,21 @@ gavi_b_6 vowels are not capitalized and consonants are capitalized
 gavi_b_7 every nasal that precedes letter two is capitalized
 gavi_b_8 no glides follow letter two
 gavi_b_9 there is at least one consonant
+geoff26-b-1 the letter that immediately follows the fifth letter is e
+geoff26-b-2 the first consonant that is not capitalized follows the second vowel
+geoff26-b-3 some letter that is adjacent to a vowel is after the c
+geoff26-b-4 all vowels are before the d that is after a vowel
+geoff26-ps2b some consonant that every t that precedes some vowel follows precedes some p
+george26-ps2b some vowel that letter four follows follows every consonant that some vowel follows
+gm463-b-1 an e that is capitalized immediately follows letter four
+gm463-b-2 every consonant that precedes letter six is capitalized
+gm463-b-3 the vowel that is capitalized is final
+gm463-b-4 the letter that immediately precedes the z is a vowel
+gn23626-b-1 the letter that immediately follows letter four is a vowel
+gn23626-b-2 the letter that immediately precedes letter six is capitalized
+gn23626-b-3 the t that appears in the string is immediately followed by a vowel
+gn23626-b-4 the a that appears in the string is immediately preceded by a consonant
+gn23626-ps2b some vowel follows a p that some consonant that a k follows precedes
 groot_a_1 there are two vowels
 groot_a_10 some vowels are capitalized or no consonant is capitalized
 groot_a_2 most consonants are capitalized
@@ -325,6 +521,16 @@ groot_a_6 there is no vowel
 groot_a_7 there are some vowels
 groot_a_8 a vowel is capitalized
 groot_a_9 some vowels are not capitalized
+grove-p-1 the e is not capitalized
+grove-p-10 some letter that follows the i and precedes the e is capitalized
+grove-p-2 the i precedes every consonant
+grove-p-3 the t precedes the k
+grove-p-4 the k is capitalized and immediately follows a vowel
+grove-p-5 the p immediately follows some vowel
+grove-p-6 no vowel that immediately precedes the t is capitalized
+grove-p-7 the t is capitalized exclusively or the e is capitalized
+grove-p-8 every consonant that immediately follows a vowel precedes the k
+grove-p-9 the consonant that immediately follows the i precedes some vowel that is capitalized
 haohuan-a-1 every letter that follows letter three follows some vowel that precedes letter five
 haohuan-c-1 some vowel that follows a consonant precedes a consonant that is adjacent to a vowel
 haohuan-c-10 a consonant that a vowel that follows a capitalized letter precedes is adjacent to a vowel
@@ -334,7 +540,7 @@ haohuan-c-2 a consonant that is capitalized follows every vowel that is next to 
 haohuan-c-3 each consonant that is adjacent to a vowel precedes a letter that is a vowel
 haohuan-c-4 some vowel that a consonant precedes is followed by a consonant that a vowel is adjacent to
 haohuan-c-5 every consonant that a capitalized letter is next to precedes a vowel that a consonant precedes
-haohuan-c-six every consonant that a vowel follows is adjacent to a vowel that a consonant precedes
+haohuan-c-6 every consonant that a vowel follows is adjacent to a vowel that a consonant precedes
 haohuan-c-7 every consonant that is followed by a vowel that is capitalized follows a vowel
 haohuan-c-8 each vowel that is adjacent to a consonant that precedes a capitalized letter is next to a consonant
 haohuan-c-9 some consonant that follows a vowel that is next to another vowel precedes a letter
@@ -343,14 +549,24 @@ haohuan-d-2 consonants that letter one is adjacent to occur once
 haohuan-d-3 consonants that precede two vowels occur once
 haohuan-d-4 the letters precede letter three occur four times
 haohuan-d-5 consonants that letter three is adjacent to occur twice
-haohuan-d-six consonants that precede two consonants occur once
+haohuan-d-6 consonants that precede two consonants occur once
+happytalia26-b-1 letter six immediately follows a vowel
+happytalia26-b-2 no vowel that follows letter four is capitalized
+happytalia26-b-3 some vowel immediately precedes the k
+happytalia26-b-4 the consonant is capitalized
+happytalia26-ps2b some i that follows every p that some e follows precedes no vowel
+hasoo26-b-1 some vowel that immediately follows letter four is capitalized
+hasoo26-b-2 some consonant that immediately precedes letter six is capitalized
+hasoo26-b-3 some consonant that immediately follows the a is capitalized
+hasoo26-b-4 some vowel that immediately precedes the b is lowercase
+hasoo26-ps2b some vowel that every consonant that some vowel follows precedes is capitalized
 hazel-a-1 every vowel is mirrored
 hazel-a-10 all capital letters are consonantal
 hazel-a-2 letter three is a glide or capitalized
 hazel-a-3 letter two is repeated
 hazel-a-4 every glide is final
 hazel-a-5 some capital letter is centered
-hazel-a-six more than one vowel follows a consonant
+hazel-a-6 more than one vowel follows a consonant
 hazel-a-7 at least one consonant is unique
 hazel-a-8 every letter is capitalized
 hazel-a-9 a capital letter immediately precedes every vowel
@@ -363,13 +579,32 @@ hazel-c-1 some e or every t or a u is odd and is not capitalized
 hazel-c-2 only penultimate vowels are unvoiced or repeated or follow some fricatives and are unvoiced
 hazel-c-3 some vowels precede a unique consonant or more than one vocalic even letter and are capitalized
 hazel-c-4 only unique vowels that are not mirrored are capital and are adjacent to letter five
+hb26-ps2b no letter that is vocalic and capitalized follows some k that follows a letter that is non- consonental
+heather-p-1 letter one and letter three are the same
+heather-p-10 all capitalized letters are the same
+heather-p-2 letter one and the first vowel are the same
+heather-p-3 the first capitalized letter and the first vowel are the same
+heather-p-4 all vowels are the same
+heather-p-5 some vowels are the same
+heather-p-6 all vowels that follow letter two are the same
+heather-p-7 some consonants that immediately precede vowels are the same
+heather-p-8 letter one and letter two and letter three are the same
+heather-p-9 letter two and letter three are not the same
+hsb68-b-1 letter six immediately follows a vowel or a t
+hsb68-b-2 letter one is the same as letter six
+hsb68-b-3 the first a is not letter three
+hsb68-b-4 the q immediately precedes a u
+iac38-b-1 letter four is a consonant that immediately follows a vowel
+iac38-b-2 every letter that precedes letter six is a vowel
+iac38-b-3 the vowel that immediately follows a b is an a
+iac38-b-4 the first consonant is a letter that immediately precedes a vowel
 ian-a-1 all glides are capitalized
 ian-a-10 there is some vowel that follows a glide
 ian-a-2 at least one letter that follows letter three is unique
 ian-a-3 every letter is unique
 ian-a-4 no unique letter is a vowel
 ian-a-5 some vowel that precedes letter five is vocalic
-ian-a-six some letters are not vocalic
+ian-a-6 some letters are not vocalic
 ian-a-7 the letter that immediately precedes letter four is letter three
 ian-a-8 the vowel that precedes a consonant is not consonantal
 ian-a-9 there are some mirrored letters
@@ -378,9 +613,15 @@ ian-b-2 there is a final capitalized e that is mirrored
 ian-b-3 all repeated letters follow some voiced glides
 ian-b-4 all glides precede some fricatives that are mirrored
 ian-b-5 more than one p follows some k that precedes every t
+icy-26-ps2b some consonant that letter two precedes follows every vowel that no s follows
+id246-b-1 a vowel that immediately follows letter five is capitalized
+id246-b-2 a consonant that immediately precedes letter four is capitalized
+id246-b-3 every vowel that precedes the t is capitalized
+id246-b-4 every consonant that immediately follows the e is capitalized
+ivan26-ps2b no consonant that is capitalized precedes every vowel that follows some consonant
 jack_a_1 there are three vowels and four consonants
 jack_a_10 all letters are letters
-jack_a_11 the third letter is distinct from the second letter 
+jack_a_11 the third letter is distinct from the second letter
 jack_a_12 the fourth letter is a vowel and the fifth letter is a consonant
 jack_a_13 no letters are consonants
 jack_a_14 there are at most three vowels and at least two consonants
@@ -416,7 +657,7 @@ jason-c-2 every vowel that a consonant is adjacent to is followed by a vowel tha
 jason-c-3 every consonant that is adjacent to a vowel that is vocalic follows a vowel
 jason-c-4 every vowel that a consonant that follows a vocalic vowel is adjacent to is preceded by a consonant
 jason-c-5 a vowel that is adjacent to a consonant follows some consonant that is a glide
-jason-c-six a vowel that a consonant is adjacent to follows some consonant that is a glide
+jason-c-6 a vowel that a consonant is adjacent to follows some consonant that is a glide
 jason-c-7 a vowel that is adjacent to a consonant that is a glide follows a consonant
 jason-c-8 a vowel that a consonant that is a glide is adjacent to follows a consonant
 jason-c-9 a vowel that precedes at least two consonants is letter two
@@ -440,6 +681,11 @@ jay_b_6 letter two and letter three are equal
 jay_b_7 letter four is final
 jay_b_8 every vowel is mirrored
 jay_b_9 letter one immediately follows a vowel
+jennkath26-b-1 some vowel that is adjacent to letter six is capitalized
+jennkath26-b-2 all letters that precede letter three are vowels
+jennkath26-b-3 the consonant that is adjacent to the a is capitalized
+jennkath26-b-4 every even letter that precedes the n is unique
+jennkath26-ps2b no consonant that follows some vowel that precedes every capitalized letter precedes a capitalized vowel
 jj_a_1 every other letter is a vowel
 jj_a_10 every consonant is unique
 jj_a_11 no letters are vowels
@@ -470,6 +716,11 @@ joe_a_6 some glides are capitalized
 joe_a_7 there are some consonants capitalized
 joe_a_8 there is a vowel
 joe_a_9 there is a glide
+joey26-ps2b some vowel that every consonant follows that letter three follows precedes some letter
+joi3-b-1 some vowel that immediately follows letter five is capitalized
+joi3-b-2 every consonant that precedes letter four is lowercase
+joi3-b-3 some vowel that is adjacent to the t is capitalized
+joi3-b-4 every letter that follows the a is lowercase
 joshua-a-1 some consonant that follows every vowel precedes some consonant that follows every vowel
 joshua-c-1 a consonant that precedes every vowel exists
 joshua-c-10 every vowel that an a follows exists
@@ -479,7 +730,7 @@ joshua-c-2 a vowel that a consonant follows is capitalized
 joshua-c-3 a consonant that a vowel that is capitalized precedes exists
 joshua-c-4 a vowel that a consonant that a t is adjacent to follows exists
 joshua-c-5 some p that is adjacent to a consonant exists
-joshua-c-six some vowel that a p precedes exists
+joshua-c-6 some vowel that a p precedes exists
 joshua-c-7 some p that a consonant that is capitalized is adjacent to exists
 joshua-c-8 some consonant that a vowel that a p is next to follows exists
 joshua-c-9 every a that follows a vowel exists
@@ -488,14 +739,14 @@ joshua-d-2 consonants that precede the letter e occur once
 joshua-d-3 vowels that follow a consonant occur four times
 joshua-d-4 the letter x that follows the letter a occurs once
 joshua-d-5 vowels that follow the letter c occur twice
-joshua-d-six a consonant that follows the letter s occurs twice
+joshua-d-6 a consonant that follows the letter s occurs twice
 julian-a-1 every consonant is a k
 julian-a-10 no vowel is a u
 julian-a-2 every consonant is a p
 julian-a-3 every consonant is a t
 julian-a-4 every vowel is a u
 julian-a-5 letter one is a k
-julian-a-six letter one is a p
+julian-a-6 letter one is a p
 julian-a-7 no consonant is a k
 julian-a-8 no consonant is a p
 julian-a-9 no consonant is a t
@@ -524,7 +775,7 @@ kai-a-2 every letter is vocalic or is unvoiced
 kai-a-3 every letter is mirrored
 kai-a-4 no vowel is centered
 kai-a-5 more than one vowel is capitalized
-kai-a-six some letter is capitalized and vocalized
+kai-a-6 some letter is capitalized and vocalized
 kai-a-7 some consonant immediately precedes letter three
 kai-a-8 some repeated letter is vocalic
 kai-a-9 exactly two consonants are capitalized
@@ -538,7 +789,31 @@ kai-c-2 every vowel that is a i or a u follows at least one glide
 kai-c-3 every letter that is not unique is adjacent to letter five or is odd
 kai-c-4 only repeated vowels precede a k or some even letters are vocalic and unique
 kai-c-5 every consonant that letter two precedes is voiced or unvoiced and no k is consonantal and capital
-kyle_a_1 the first letter is a consonant 
+kat26-b-1 some vowel that is adjacent to the c is lowercase
+kat26-b-2 some vowel that immediately follows the k is adjacent to a consonant that is capitalized
+kat26-b-3 every consonant that comes after letter four is adjacent to a vowel that is capitalized
+kat26-b-4 exactly two vowels that come before letter six are immediately followed by a consonant that is lowercase
+kat26-ps2b some question that every page that a problem follows precedes follows every section
+ken26-ps2b some vowel that letter three follows that follows some consonant precedes some consonant
+kestrel-p-1 some consonant is adjacent to a vowel that follows it
+kestrel-p-10 every vowel that follows a capitalized letter is adjacent to a consonant that precedes it
+kestrel-p-2 every capitalized letter precedes a vowel that is adjacent to it
+kestrel-p-3 no vowel that is capitalized follows a consonant that is adjacent to it
+kestrel-p-4 every consonant is adjacent to a vowel that it precedes
+kestrel-p-5 a u is adjacent to every consonant that precedes it
+kestrel-p-6 some even letter is capitalized and follows a vowel that is adjacent to it
+kestrel-p-7 no consonant precedes a vowel that it is adjacent to
+kestrel-p-8 every t is adjacent to a vowel that follows a consonant that precedes it
+kestrel-p-9 at least one vowel is adjacent to every capitalized consonant that follows it
+kg444-b-1 letter four which is a vowel is capitalized
+kg444-b-2 letter six which is a consonant is followed by a vowel
+kg444-b-3 the letter that immediately follows the only t is a vowel
+kg444-b-4 the letter that immediately precedes the only b is capitalized
+ktt38-b-1 the seventh letter is a vowel that is capitalized
+ktt38-b-2 the third letter is a vowel that follows a vowel
+ktt38-b-3 the vowel is a letter that is capitalized
+ktt38-b-4 the vowel is a letter that comes first
+kyle_a_1 the first letter is a consonant
 kyle_a_10 there are three consonants
 kyle_a_2 every letter is either capitalized or a vowel
 kyle_a_3 there are two vowels
@@ -548,13 +823,23 @@ kyle_a_6 the second letter is immediately followed by a vowel
 kyle_a_7 all consonants are not capitalized
 kyle_a_8 there are at most two vowels
 kyle_a_9 the letter e shows up twice
+lark-p-1 the word has exactly one capital vowel
+lark-p-10 at most one capital letter follows letter two and precedes letter five
+lark-p-2 there are at most two consonants that follow letter three
+lark-p-3 at least two vowels precede letter four
+lark-p-4 the word has one to two capital consonants
+lark-p-5 there are exactly two consonants that are adjacent to letter three
+lark-p-6 letter two precedes at most one capital consonant
+lark-p-7 there are two to four consonants that follow letter one
+lark-p-8 the word has at least three letters that are not capitalized
+lark-p-9 exactly two letters follow at least one capital vowel
 legend-a-1 a glide is a vowel
 legend-a-10 some glide that precedes letter five is capitalized
 legend-a-2 some vowel that follows letter four is final
 legend-a-3 every consonant is even
 legend-a-4 every vowel is adjacent to letter one
 legend-a-5 some capitalized letter is a fricative
-legend-a-six every glide that is adjacent to letter two is vocalic
+legend-a-6 every glide that is adjacent to letter two is vocalic
 legend-a-7 every vowel that follows letter three is unique
 legend-a-8 no letters are vocalic
 legend-a-9 every consonant that is capitalized immediately precedes a vowel
@@ -573,16 +858,16 @@ leif-b-2 the letter a occurs once
 leif-b-3 vowels that follow consonants occur once
 leif-b-4 consonants that are not adjacent to letter four occur twice
 leif-b-5 letters that consonants are adjacent to occur twice
-leif-b-six letter two occurs once
+leif-b-6 letter two occurs once
 leif-c-1 some fricative that follows a vowel precedes a vowel that is capitalized
-leif-c-10 every consonant precedes a vowel that a fricative that precedes a liquid is adjacent to 
+leif-c-10 every consonant precedes a vowel that a fricative that precedes a liquid is adjacent to
 leif-c-11 every unique consonant that a vowel that immediately precedes a consonant is adjacent to is capitalized
 leif-c-12 some unique glide that a vowel that a vowel immediately precedes immediately precedes is capitalized
 leif-c-2 every plosive that precedes a consonant follows some vowel that is adjacent to a liquid
 leif-c-3 some nasal that follows a liquid precedes a letter that is the third letter
 leif-c-4 every consonant that follows a vowel that is capitalized is adjacent to a glide
 leif-c-5 every liquid that is adjacent to a vowel that is adjacent to a vowel is capitalized
-leif-c-six some letter that is adjacent to a fricative that is adjacent to a capitalized vowel is capitalized
+leif-c-6 some letter that is adjacent to a fricative that is adjacent to a capitalized vowel is capitalized
 leif-c-7 every vowel that a glide precedes is surrounded by consonants that a plosive follows
 leif-c-8 some fricative that a vowel follows is adjacent to a liquid that a vowel follows
 leif-c-9 every letter that the letter three follows precedes some vowel that a liquid is adjacent to
@@ -592,7 +877,7 @@ levi-a-2 every capital letter is a vowel
 levi-a-3 every letter is centered
 levi-a-4 only letter three is centered
 levi-a-5 all repeated letters are capitalized
-levi-a-six there is more than one consonant
+levi-a-6 there is more than one consonant
 levi-a-7 no vowel immediately follows letter two
 levi-a-8 letter one is not unique
 levi-a-9 a repeated letter is a vowel
@@ -604,6 +889,16 @@ levi-c-2 all fricatives are consonantal and unvoiced and there is no fricative t
 levi-c-3 only centered vowels follow even consonants and no glide immediately follows a p
 levi-c-4 more than one fricative that letter two follows follows a consonantal fricative
 levi-c-5 there are some glides that immediately precede at least one e and more than one u
+lichen-p-1 a fricative follows a consonant if capitalized
+lichen-p-10 there is more than one vowel that precedes no consonant if a voiced letter that is not penultimate immediately follows some t when not centered
+lichen-p-2 letter four is h if letter three is c and precedes a t
+lichen-p-3 a consonant that immediately follows a vowel is p or t or k if there is a capitalized vowel when letter one is vocalic
+lichen-p-4 there is a not not not not not repeated consonant that follows a vowel if more than one vowel is unique
+lichen-p-5 the consonant that follows every vowel is unvoiced if the letter that precedes the penultimate letter is not voiced
+lichen-p-6 only the letter that immediately precedes the penultimate letter is unvoiced if more than one letter is vocalic
+lichen-p-7 all vowels are adjacent to a consonant that is voiced if at least one voiced consonant is unique
+lichen-p-8 a vowel is unique and follows more than one consonant when odd
+lichen-p-9 all letters are mirrored when there is some voiced consonant
 lucas_a_1 every letter is alphabetical
 lucas_a_10 no vowel is consonantal
 lucas_a_2 at least one consonant is plosive
@@ -614,6 +909,11 @@ lucas_a_6 letter four is final
 lucas_a_7 less than two letters are consonantal
 lucas_a_8 letter two is neither a plosive nor a glide
 lucas_a_9 letter three and letter four are the same
+lw-26-ps2b some vowel that every consonant follows follows every vowel that is capitalized
+lw-b-1 letter six is a vowel that precedes a consonant
+lw-b-2 letter seven is is a consonant and final
+lw-b-3 some vowel that follows the s is capitalized
+lw-b-4 every even letter that follows the s is a consonant
 lyra_a_1 there is at least one glide that follows a vowel
 lyra_a_10 no letter immediately follows a consonant
 lyra_a_2 no consonant follows letter two
@@ -624,9 +924,9 @@ lyra_a_6 no vowel is final and penultimate
 lyra_a_7 there is a vowel that is final and repeated
 lyra_a_8 exactly one glide immediately precedes the penultimate letter
 lyra_a_9 there is a vowel that is capitalized and repeated
-lyra_b_1 every vowel is unique 
+lyra_b_1 every vowel is unique
 lyra_b_10 only letter three is vocalic
-lyra_b_2 a glide is penultimate and is adjacent to at least one vowel 
+lyra_b_2 a glide is penultimate and is adjacent to at least one vowel
 lyra_b_3 there is a consonant that is final and is capitalized
 lyra_b_4 more than one vowel immediately follows letter three
 lyra_b_5 all consonants precede letter four
@@ -634,23 +934,39 @@ lyra_b_6 only letter two is repeated
 lyra_b_7 letter one is capitalized exclusively or letter two is capitalized
 lyra_b_8 no consonant is adjacent to more than one vowel
 lyra_b_9 some vowel follows every consonant
+maple-p-1 letter three follows every b if letter one is a consonant
+maple-p-10 every letter is capitalized if no letter is capitalized
+maple-p-2 all vowels are capitalized if some consonant is capitalized
+maple-p-3 consonants are adjacent and capitalized if every vowel is not capitalized
+maple-p-4 every vowel is unique when capitalized
+maple-p-5 some a or b or c or d or e or f or g or h or i or j or k or l or m or n or o or p or q or r or s or t or u or v or w or x or y or z is unique if every letter is not unique
+maple-p-6 y follows every vowel if every vowel precedes letter two when capitalized
+maple-p-7 every t is adjacent if every letter is vocalic
+maple-p-8 no letter is consonantal if every vowel is a or e when every e precedes every a if capitalized
+maple-p-9 every vowel is unique if every vowel is e when every consonant is g if every g is adjacent and every consonant is not unique
+marieroberts2026-ps2b no vowel that follows every consonant follows a vowel that some e precedes
 mateo-a-1 every letter that precedes a t precedes a u
 mateo-a-10 no letter that every consonant follows is capitalized
 mateo-a-2 there is exactly one letter that precedes a d
 mateo-a-3 some t immediately follows a u and immediately precedes a d
 mateo-a-4 there is at most one consonant
 mateo-a-5 letter one is final
-mateo-a-six every letter that a t follows follows a t
+mateo-a-6 every letter that a t follows follows a t
 mateo-a-7 there is no capitalized u
 mateo-a-8 no consonant is repeated
 mateo-a-9 some consonant is adjacent to a repeated vowel
+megan26-b-1 letter six is a vowel that is capitalized
+megan26-b-2 every letter that follows letter three is a t
+megan26-b-3 the vowel that is capitalized is final
+megan26-b-4 the letter that immediately precedes the b is a vowel
+megan26-ps2b some consonant that every vowel that follows a consonant follows is capitalized
 mia-a-1 all letters are voiced
 mia-a-10 there is a final vowel
 mia-a-2 all vowels follow consonants
 mia-a-3 at least one glide is repeated
 mia-a-4 every letter is capitalized or consonantal
 mia-a-5 exactly one consonant is penultimate
-mia-a-six letter three is unique
+mia-a-6 letter three is unique
 mia-a-7 letter four is centered and is unvoiced
 mia-a-8 only letter two is even
 mia-a-9 some vowel is adjacent to letter four
@@ -684,13 +1000,33 @@ mihika_b_6 there are less vowels than consonants
 mihika_b_7 there are no glides
 mihika_b_8 the letter following the initial letter is not a consonant
 mihika_b_9 some letters are vowels
+mjp26-ps2b every vowel that letter two precedes follows some consonant that precedes some t
+mjp378-b-1 some vowel that precedes letter four is an a
+mjp378-b-2 every consonant that follows letter six is a t
+mjp378-b-3 some letter that immediately follows the b is a vowel
+mjp378-b-4 every vowel that precedes the final consonant is an e
+mnh26-ps2b every consonant that some vowel follows precedes a vowel that is capitalized
+mnh49-b-1 some vowel that follows letter four is capitalized
+mnh49-b-2 every vowel that precedes letter five is capitalized
+mnh49-b-3 the letter that immediately follows the t is a vowel
+mnh49-b-4 the consonant that is capitalized precedes every vowel
+moss-p-1 every odd consonant that follows a vowel is adjacent to it
+moss-p-10 there is a vowel that precedes a k and is not adjacent to it
+moss-p-2 no p that precedes a vowel is adjacent to it
+moss-p-3 every unvoiced consonant that follows a voiced consonant follows it immediately
+moss-p-4 every unvoiced letter that precedes a final vowel precedes it immediately
+moss-p-5 every k that follows a centered vowel follows it immediately
+moss-p-6 every voiced letter that follows a p follows it immediately and is even
+moss-p-7 no t that a vowel follows is adjacent to it
+moss-p-8 each even letter that precedes a k precedes it immediately or is capitalized
+moss-p-9 all capitalized letters that follow a t follow it immediately
 mufasa-a-1 more than one vowel precedes a consonant
 mufasa-a-10 every even letter or some odd letter is a consonant
 mufasa-a-2 every unvoiced letter is repeated
 mufasa-a-3 only capitalized letters are final
 mufasa-a-4 there is at least one vowel that is capitalized
 mufasa-a-5 letter three follows a vowel or a capitalized letter
-mufasa-a-six no i immediately precedes letter four
+mufasa-a-6 no i immediately precedes letter four
 mufasa-a-7 there is a fricative that is centered
 mufasa-a-8 there are more than one unique glides
 mufasa-a-9 all unvoiced letters are odd
@@ -709,7 +1045,7 @@ muhammad-a-2 every letter is mirrored
 muhammad-a-3 only vowels are capitalized
 muhammad-a-4 letter two is capitalized exclusively or letter four is consonantal
 muhammad-a-5 no consonant is capitalized
-muhammad-a-six some consonant is repeated
+muhammad-a-6 some consonant is repeated
 muhammad-a-7 letter three immediately follows letter two
 muhammad-a-8 some vowel precedes a consonant
 muhammad-a-9 every vowel is unique
@@ -732,12 +1068,21 @@ nickc_a_6 there are at least two consonants
 nickc_a_7 some vowel is initial
 nickc_a_8 every vowel follows a glide
 nickc_a_9 no consonants are adjacent to a vowel
+nicoletta26-b-1 some vowel that precedes letter three is capitalized
+nicoletta26-b-2 some consonant that follows letter five is not unique
+nicoletta26-b-3 the capitalized letter is a vowel that follows a consonant
+nicoletta26-b-4 every consonant that follows the k is capitalized
+nicoletta26-ps2b some vowel that precedes every consonant that letter five follows follows some t
+ny224-b-1 some t that follows letter five is capitalized
+ny224-b-2 all s that precedes letter five are not capitalized
+ny224-b-3 the vowel that follows some h precedes t
+ny224-b-4 some consonant follows the capitalized a
 olex-a-1 the letter t which starts the string occurs twice
 olex-a-2 the vowels that appear in uppercase occur once
 olex-a-3 the letter s occurs four times in strings that have no vowels
 olex-a-4 consonants that the letter g follows occur twice
 olex-a-5 the letter r occurs once in strings that contain at least one digit
-olex-a-six letters that precede no uppercase vowels occur twice
+olex-a-6 letters that precede no uppercase vowels occur twice
 olex-c-1 some consonant that is adjacent to a vowel follows every vowel that is adjacent to a consonant
 olex-c-10 some consonant that some vowel that a digit precedes follows follows some vowel
 olex-c-11 every vowel that some consonant that a vowel follows precedes precedes some consonant
@@ -746,7 +1091,7 @@ olex-c-2 every vowel that precedes a consonant follows some consonant that is ad
 olex-c-3 some letter that is uppercase precedes every vowel that precedes a consonant
 olex-c-4 some vowel that a consonant follows precedes every consonant that a vowel follows
 olex-c-5 every consonant that some vowel precedes follows some vowel that a consonant precedes
-olex-c-six some letter that a digit is adjacent to follows every digit that a letter is adjacent to
+olex-c-6 some letter that a digit is adjacent to follows every digit that a letter is adjacent to
 olex-c-7 some consonant that is adjacent to a vowel that is uppercase follows some vowel
 olex-c-8 every vowel that follows a consonant that precedes a vowel precedes some consonant
 olex-c-9 some letter that is adjacent to a consonant that is adjacent to a vowel precedes some consonant
@@ -756,7 +1101,7 @@ olivia-a-2 only letter two is vocalic
 olivia-a-3 a glide is adjacent to letter five
 olivia-a-4 no vowel is repeated
 olivia-a-5 every capitalized letter follows a vowel or a glide
-olivia-a-six some vocalic letter immediately precedes a consonant
+olivia-a-6 some vocalic letter immediately precedes a consonant
 olivia-a-7 there is at least one consonant
 olivia-a-8 a vowel that follows a consonant is unique
 olivia-a-9 every letter is a fricative
@@ -769,6 +1114,16 @@ olivia-c-2 no glide that follows a vowel that follows all capitalized letters fo
 olivia-c-3 letter five is a consonant and follows more than one letter that is a e
 olivia-c-4 all glides are capital exclusively or some unique letters precede a e that is odd and capitalized
 olivia-c-5 only letter two is vocalic or immediately follows a centered even p
+opal-p-1 the word has exactly four letters that are adjacent to a vowel
+opal-p-10 at most one vowel that follows letter two is adjacent to exactly two consonants
+opal-p-2 there are at least two capital vowels that precede letter six
+opal-p-3 at most three vowels follow letter four
+opal-p-4 the word has three to five vowels
+opal-p-5 letter five is adjacent to exactly two consonants
+opal-p-6 there are one to two capital letters that are adjacent to letter four
+opal-p-7 at least four consonants are not capitalized
+opal-p-8 exactly one consonant follows letter six and precedes letter nine
+opal-p-9 letter one precedes two to six vowels that are not capitalized
 patrick-c-1 some consonant that precedes a vowel follows every vowel that is adjacent to a consonant
 patrick-c-10 a consonant that some vowel that a consonant precedes follows precedes a vowel
 patrick-c-11 some vowel that every consonant that a vowel follows is adjacent to precedes a consonant
@@ -777,7 +1132,7 @@ patrick-c-2 every vowel that follows a consonant precedes some consonant that is
 patrick-c-3 a consonant that is adjacent to a vowel precedes every consonant that follows a vowel
 patrick-c-4 some vowel that a consonant precedes follows every consonant that a vowel precedes
 patrick-c-5 every consonant that a vowel follows precedes some vowel that a consonant follows
-patrick-c-six a consonant that a vowel is adjacent to precedes every vowel that a consonant is adjacent to
+patrick-c-6 a consonant that a vowel is adjacent to precedes every vowel that a consonant is adjacent to
 patrick-c-7 a consonant that is adjacent to a vowel that is capitalized precedes a vowel
 patrick-c-8 some vowel that follows a consonant that is capitalized precedes every consonant
 patrick-c-9 every consonant that precedes a vowel that precedes a consonant follows a vowel
@@ -786,7 +1141,17 @@ patrick-d-2 vowels that consonants surround occur once
 patrick-d-3 letters that appear in even positions occur four times
 patrick-d-4 the consonant that follows the first vowel occurs twice
 patrick-d-5 consonants that precede vowels occur once
-patrick-d-six the vowel that ends the string occurs four times
+patrick-d-6 the vowel that ends the string occurs four times
+pebble-p-1 at most two vowels follow the first consonant
+pebble-p-10 at least two vowels follow the first consonant and no vowel lies between the first and last consonant
+pebble-p-2 a vowel lies between the first and last consonant
+pebble-p-3 not every vowel lies between the first and last consonant
+pebble-p-4 all vowels that follow the first consonant lie between the first and last consonant
+pebble-p-5 no vowel follows the first consonant or a vowel lies between the first and last consonant
+pebble-p-6 at most two consonants follow the first vowel and at least one vowel lies between the first and last consonant
+pebble-p-7 some consonant that follows a vowel is between the first and last consonant
+pebble-p-8 a vowel is between letter two and letter five
+pebble-p-9 some vowel that follows the first consonant precedes some consonant
 punc_a_1 exactly two consonants
 punc_a_10 letter three is final
 punc_a_2 no vowel is capitalized
@@ -797,23 +1162,48 @@ punc_a_6 exactly one vowel follows letter two
 punc_a_7 there are exactly two vowels
 punc_a_8 no glide is capitalized
 punc_a_9 letter one is initial and is a consonant
+quartz-p-1 no vowel is the same as letter one
+quartz-p-10 all letters that follow a p are the same
+quartz-p-2 more than one consonant is the same as a k
+quartz-p-3 only letter four is the same as a t
+quartz-p-4 there is a consonant that is the same as letter five
+quartz-p-5 every letter that follows a k is the same as letter two
+quartz-p-6 a penultimate letter and a final letter are not the same
+quartz-p-7 a capital letter and a letter that is not capital are the same
+quartz-p-8 letter five and letter two are the same
+quartz-p-9 a vowel that follows letter two and a consonant that precedes a k are not the same
+reed-p-1 there are more odd vowels than even vowels
+reed-p-10 fewer vowels than consonants follow a vowel that immediately follows letter two
+reed-p-2 there are fewer repeated letters than unique letters
+reed-p-3 more vowels than consonants follow letter two
+reed-p-4 fewer glides than fricatives precede letter five
+reed-p-5 more consonants than vowels immediately precede some e
+reed-p-6 there are more unique vowels that precede some u than repeated consonants that follow some u
+reed-p-7 there are fewer consonants that follow every e than vowels that precede every e
+reed-p-8 more capitalized vowels than capitalized consonants immediately follow a vowel
+reed-p-9 there are more even consonants that follow letter three than odd vowels that precede letter five
+rishab26-b-1 a vowel that is capitalized follows letter three
+rishab26-b-2 all vowels that follow letter four are unique
+rishab26-b-3 the b that is final is adjacent to the vowel
+rishab26-b-4 all consonants follow the vowel that is unique
+rishab26-ps2b every k that some t follows follows every vowel that follows letter two
 rtyobr_a_1 every vowel comes last
 rtyobr_a_10 the first and last letters are vowels
-rtyobr_a_2 every vowel comes first 
+rtyobr_a_2 every vowel comes first
 rtyobr_a_3 the first letter is a vowel
 rtyobr_a_4 no letter is a vowel
 rtyobr_a_5 the last letter is a vowel
 rtyobr_a_6 there are four vowels
 rtyobr_a_7 there are no vowels adjacent to a consonant
 rtyobr_a_8 every vowel is adjacent to a consonant
-rtyobr_a_9 the first and last letters are not vowels 
+rtyobr_a_9 the first and last letters are not vowels
 sahib-a-1 some vowel that precedes letter six follows every consonant that follows letter two that precedes some vowel
 sahib-b-1 the letter p occurs three times
 sahib-b-2 vowels that digit five is adjacent to occur once
 sahib-b-3 symbols that follow all consonants occur twice
 sahib-b-4 letters which appear in pairs occur four times
 sahib-b-5 the number that occurs once is the digit seven
-sahib-b-six vowels which occur three times include the letter e
+sahib-b-6 vowels which occur three times include the letter e
 sahib-c-1 some vowel that is adjacent to a consonant follows every consonant that is adjacent to a vowel
 sahib-c-10 some consonant that a vowel that is capitalized precedes follows every vowel
 sahib-c-11 every vowel that some consonant that a vowel follows precedes is adjacent to a consonant
@@ -822,7 +1212,7 @@ sahib-c-2 every consonant that precedes a vowel is followed by some vowel that i
 sahib-c-3 some letter that is adjacent to an upper case consonant precedes every consonant that is adjacent to a vowel
 sahib-c-4 some consonant that is adjacent to a vowel that is capitalized precedes every vowel
 sahib-c-5 a vowel that is adjacent to a consonant that precedes a vowel follows every consonant
-sahib-c-six every consonant that is adjacent to a vowel that is adjacent to a vowel follows some vowel
+sahib-c-6 every consonant that is adjacent to a vowel that is adjacent to a vowel follows some vowel
 sahib-c-7 some consonant that a vowel precedes follows every vowel that a consonant is adjacent to
 sahib-c-8 every vowel that a consonant follows precedes some consonant that a vowel is adjacent to
 sahib-c-9 some vowel that a consonant is adjacent to follows every consonant that a vowel precedes
@@ -835,7 +1225,7 @@ sahil-c-2 some vowel that precedes a consonant follows each letter that is capit
 sahil-c-3 some letter that occurs after a vowel precedes every consonant that is adjacent to a vowel
 sahil-c-4 a letter that is adjacent to a vowel that precedes a consonant occurs frequently
 sahil-c-5 every consonant that follows a letter that is capitalized occurs twice
-sahil-c-six some vowel that is preceded by a consonant that is adjacent to a vowel occurs often
+sahil-c-6 some vowel that is preceded by a consonant that is adjacent to a vowel occurs often
 sahil-c-7 some consonant follows every letter that a vowel that is capitalized precedes
 sahil-c-8 any vowel precedes every consonant that a letter that is adjacent to a vowel follows
 sahil-c-9 a consonant follows each vowel that a letter that follows a consonant precedes
@@ -844,13 +1234,13 @@ sahil-d-2 vowels that consonants follow occur three times
 sahil-d-3 consonants that begin words occur once
 sahil-d-4 a vowel that a precedes occurs once
 sahil-d-5 some consonant that follows e occurs twice
-sahil-d-six the letter that o follows occurs once
+sahil-d-6 the letter that o follows occurs once
 sam-a-1 the letter a occurs once
 sam-a-2 the letter t occurs twice
 sam-a-3 the letter e occurs four times
 sam-a-4 letters that follow the letter b occur once
 sam-a-5 letters that the word repeats occur twice
-sam-a-six vowels that the string contains occur four times
+sam-a-6 vowels that the string contains occur four times
 sam-c-10 a fricative that is unique immediately precedes a vowel that is centered
 sam-c-11 every vowel that a glide follows is adjacent to a consonant that a p precedes
 sam-c-12 a consonant that a vowel follows is capitalized and mirrors a vowel that a glide is adjacent to
@@ -871,7 +1261,7 @@ sanjana-c-2 every consonant that is adjacent to a vowel precedes a consonant
 sanjana-c-3 a letter that is adjacent to a vowel follows a consonant
 sanjana-c-4 some consonant that a vowel precedes follows a vowel
 sanjana-c-5 every vowel that a consonant follows is adjacent to a vowel
-sanjana-c-six a consonant that a vowel is adjacent to precedes a consonant
+sanjana-c-6 a consonant that a vowel is adjacent to precedes a consonant
 sanjana-c-7 some vowel that is adjacent to a consonant that is capitalized follows a consonant
 sanjana-c-8 every consonant that is adjacent to a vowel that is vocalic precedes a vowel
 sanjana-c-9 a consonant that is adjacent to a letter that is a vowel follows a vowel
@@ -883,10 +1273,15 @@ santi-c-2 a vowel that is adjacent to a consonant precedes each consonant that i
 santi-c-3 each letter that is adjacent to a vowel follows a letter that is a consonant
 santi-c-4 some consonant that a vowel is adjacent to follows every letter that a consonant precedes
 santi-c-5 every vowel that a consonant follows is adjacent to a letter that a vowel follows
-santi-c-six each letter that a consonant is adjacent to precedes some letter that a vowel is adjacent to
+santi-c-6 each letter that a consonant is adjacent to precedes some letter that a vowel is adjacent to
 santi-c-7 some consonant that is adjacent to a vowel that is capitalized follows a letter
 santi-c-8 a vowel that is adjacent to a consonant that is lowercase precedes every consonant
 santi-c-9 each letter that is adjacent to a letter that is a vowel is adjacent to a consonant
+serkturk26-b-1 letter six is a vowel that is capitalized
+serkturk26-b-2 every vowel that precedes letter four is capitalized
+serkturk26-b-3 the consonant that immediately follows an e is capitalized
+serkturk26-b-4 every vowel that follows the k is final
+serkturk26-ps2b every vowel that follows some k precedes no s that is capitalized
 shefali-c-1 some letter that is adjacent to a consonant is repeated and some letter that is capitalized is final
 shefali-c-10 a consonant that a vowel that a p is adjacent to follows is capitalized
 shefali-c-11 a vowel that a letter that follows a t precedes is final
@@ -895,10 +1290,15 @@ shefali-c-2 a vowel that follows a glide precedes every vowel that is voiced
 shefali-c-3 a consonant that is centered follows a letter that is adjacent to a vowel
 shefali-c-4 a vowel that a consonant follows is voiced and a consonant that a glide follows is final
 shefali-c-5 a letter that some capital vowel follows is a fricative and a consonant that a vowel follows is odd
-shefali-c-six a vowel that a repeated letter precedes is capitalized and a letter that a consonant follows is centered
+shefali-c-6 a vowel that a repeated letter precedes is capitalized and a letter that a consonant follows is centered
 shefali-c-7 a letter that is adjacent to a vowel that is capitalized is final
 shefali-c-8 a consonant that is adjacent to a letter that is repeated is a glide
 shefali-c-9 a vowel that is adjacent to a consonant that is centered is unvoiced
+shlok26-b-1 every vowel that precedes letter five is immediately followed by a consonant
+shlok26-b-2 exactly two consonants that follow letter three are capitalized
+shlok26-b-3 exactly one vowel that precedes the t is capitalized
+shlok26-b-4 every consonant that follows the a is immediately preceded by a vowel
+shlok26-ps2b every consonant that follows some vowel that precedes letter three follows every vowel
 sky_a_10 the initial letter and the final letter are the same
 sky_a_2 letter two is either a vowel or capitalized
 sky_a_3 all vowels are repeated
@@ -918,6 +1318,26 @@ sky_b_6 only one consonant is capitalized
 sky_b_7 some vowel is repeated
 sky_b_8 letter two is an n
 sky_b_9 every consonant follows letter one
+spruce-p-1 every consonant that precedes a vowel is between the first letter and the fifth letter
+spruce-p-10 the last vowel is between the first consonant and second consonant
+spruce-p-2 at least two consonants are between the first vowel and the last letter
+spruce-p-3 there is more than one vowel between the first consonant and the second consonant
+spruce-p-4 at most one vowel is between the first consonant and the second consonant
+spruce-p-5 every vowel is between the first consonant and the last consonant
+spruce-p-6 there is no consonant between the first vowel and second vowel
+spruce-p-7 letter four is between the first vowel and the last vowel
+spruce-p-8 there are three consonants between the first vowel and the second vowel
+spruce-p-9 at most one consonant is not between the first vowel and last vowel
+thistle-p-1 every third capitalized consonant is a t
+thistle-p-10 every third consonant immediately follows an a
+thistle-p-2 every second vowel is an a
+thistle-p-3 every second vowel immediately follows a consonant
+thistle-p-4 every second letter immediately follows a consonant
+thistle-p-5 every third a precedes a t
+thistle-p-6 every third a immediately precedes a t
+thistle-p-7 every second vowel precedes every consonant
+thistle-p-8 every second vowel is a t
+thistle-p-9 every second lowercase vowel is an a
 timberland_a_1 there is a glide and every vowel is capitalized
 timberland_a_10 there are exactly two vowels in the second half
 timberland_a_2 some vowel is a glide
@@ -935,10 +1355,30 @@ vo-c-2 every letter that is adjacent to a consonant follows some vowel that is a
 vo-c-3 no consonant that is adjacent to an a precedes a vowel that is adjacent to a t
 vo-c-4 some consonant that a vowel is adjacent to follows every vowel that a consonant is adjacent to
 vo-c-5 no vowel that a capital letter is adjacent to precedes some consonant that a vowel is adjacent to
-vo-c-six every glide that a t is adjacent to follows a consonant that a vowel is adjacent to
+vo-c-6 every glide that a t is adjacent to follows a consonant that a vowel is adjacent to
 vo-c-7 every consonant that is adjacent to a vowel that is capitalized precedes a p
 vo-c-8 some vowel that is adjacent to a consonant that is adjacent to an a follows a t
 vo-c-9 a letter that is adjacent to a consonant that follows a vowel precedes every vowel
+willow-p-1 every consonant follows a vowel that is adjacent to it
+willow-p-10 a vowel that is not capitalized is adjacent to every consonant that precedes it
+willow-p-2 some vowel precedes a capitalized consonant that is adjacent to it
+willow-p-3 no capitalized letter is adjacent to a vowel that follows it
+willow-p-4 some consonant is adjacent to every vowel that follows it
+willow-p-5 every vowel that is capitalized is adjacent to a letter that precedes it
+willow-p-6 more than one consonant precedes a vowel that it is adjacent to
+willow-p-7 no e that is capitalized is adjacent to a consonant that follows it
+willow-p-8 some voiced consonant follows a vowel that precedes a capitalized letter that is adjacent to it
+willow-p-9 every odd letter is adjacent to a consonant that follows it
+wren-p-1 a u occurs twice
+wren-p-10 a capitalized consonant that precedes a consonant occurs twice
+wren-p-2 vowels that precede a letter t occurs three times
+wren-p-3 a vowel that follows t occurs once
+wren-p-4 a capitalized letter occurs four times
+wren-p-5 a consonant occurs three times
+wren-p-6 a capitalized letter that precedes a vowel occurs once
+wren-p-7 a t that precedes a consonant occurs twice
+wren-p-8 a capital that follows a capital occurs three times
+wren-p-9 a consonant that follows a vowel that follows a consonant that follows a capital occurs twice
 xander-a-1 every e that follows some glide follows some k that precedes some t
 xander-c-1 there is a vowel that is adjacent to a vowel and follows a fricative that is capitalized
 xander-c-10 every letter that some letter that some letter follows follows is a consonant
@@ -948,7 +1388,7 @@ xander-c-2 no vowel that is capitalized precedes a consonant that is capitalized
 xander-c-3 the letter that no letters follow is adjacent to a plosive that is unvoiced
 xander-c-4 there is an r that is adjacent to an e that is adjacent to a d
 xander-c-5 every letter that is a voiced consonant that follows a vowel is adjacent to the third letter
-xander-c-six there is a q that immediately precedes a letter that is not a u
+xander-c-6 there is a q that immediately precedes a letter that is not a u
 xander-c-7 the fourth letter follows every consonant that a nasal that is adjacent to a fricative follows
 xander-c-8 exactly one e follows every vowel that a vowel that follows a glide precedes
 xander-c-9 no a is adjacent to an n that some nasal that is capitalized precedes
@@ -957,7 +1397,7 @@ xander-d-2 vowels that the letter u follows occur once
 xander-d-3 consonants that follow a consonant occur three times
 xander-d-4 the letter e occurs zero times
 xander-d-5 vowels that glides precede occur two times
-xander-d-six plosives that are adjacent to a plosive occur one time
+xander-d-6 plosives that are adjacent to a plosive occur one time
 youssef_a_1 every consonant in the second part is capitalized
 youssef_a_10 all but one consonant is capitalized
 youssef_a_2 every vowel is unique
@@ -984,7 +1424,7 @@ zoe-a-2 a consonant immediately precedes every vowel
 zoe-a-3 letter two is vocalic or letter three is unique
 zoe-a-4 all capitalized vowels are final
 zoe-a-5 at least one glide is repeated
-zoe-a-six there are voiced consonants
+zoe-a-6 there are voiced consonants
 zoe-a-7 all vowels are capitalized and all consonants are not capitalized
 zoe-a-8 only glides are repeated
 zoe-a-9 a vowel is adjacent to every consonant
