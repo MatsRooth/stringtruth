@@ -3,29 +3,36 @@ adjacent A D J A C E N T
 after A F T E R
 all A L L
 alphabetical A L P H A B E T I C A L
+alphabetically A L P H A B E T I C A L L Y
 an A N
 and A N D
 another A N O T H E R
 any A N Y
 appear A P P E A R
+appears A P P E A R S
 are A R E
+as A S
 at A T
 b B
 balanced B A L A N C E D
 before B E F O R E
 begin B E G I N
+between B E T W E E N
 but B U T
 by B Y
 c C
 capital C A P I T A L
+capitalised C A P I T A L I S E D
 capitalized C A P I T A L I Z E D
 case C A S E
 centered C E N T E R E D
+come C O M E
 comes C O M E S
 consecutive C O N S E C U T I V E
 consonant C O N S O N A N T
 consonantal C O N S O N A N T A L
 consonants C O N S O N A N T S
+consonental C O N S O N E N T A L
 contain C O N T A I N
 contains C O N T A I N S
 d D
@@ -46,6 +53,7 @@ except E X C E P T
 exclusively E X C L U S I V E L Y
 exists E X I S T S
 f F
+fewer F E W E R
 fifth F I F T H
 final F I N A L
 first F I R S T
@@ -66,14 +74,17 @@ glide G L I D E
 glides G L I D E S
 h H
 half H A L F
+has H A S
 have H A V E
 i I
+if I F
 immediately I M M E D I A T E L Y
 in I N
 include I N C L U D E
 initial I N I T I A L
 is I S
 it I T
+j J
 k K
 l L
 last L A S T
@@ -81,9 +92,12 @@ least L E A S T
 less L E S S
 letter L E T T E R
 letters L E T T E R S
+lie L I E
+lies L I E S
 liquid L I Q U I D
 lower L O W E R
 lowercase L O W E R C A S E
+m M
 mirrored M I R R O R E D
 mirrors M I R R O R S
 more M O R E
@@ -93,7 +107,9 @@ nasal N A S A L
 nasals N A S A L S
 neither N E I T H E R
 next N E X T
+nine N I N E
 no N O
+non- N O N -
 nor N O R
 not N O T
 number N U M B E R
@@ -107,25 +123,34 @@ once O N C E
 one O N E
 only O N L Y
 or O R
+order O R D E R
 other O T H E R
 p P
+page P A G E
 pairs P A I R S
 part P A R T
 penultimate P E N U L T I M A T E
 plosive P L O S I V E
 plosives P L O S I V E S
+position P O S I T I O N
 positions P O S I T I O N S
 precede P R E C E D E
 preceded P R E C E D E D
 precedes P R E C E D E S
+problem P R O B L E M
 q Q
+question Q U E S T I O N
 r R
 repeated R E P E A T E D
 repeats R E P E A T S
+reverse R E V E R S E
+right R I G H T
 s S
 same S A M E
 second S E C O N D
+section S E C T I O N
 seven S E V E N
+seventh S E V E N T H
 shows S H O W S
 six S I X
 some S O M E
@@ -141,6 +166,7 @@ t T
 than T H A N
 that T H A T
 the T H E
+then T H E N
 there T H E R E
 third T H I R D
 three T H R E E
@@ -161,10 +187,13 @@ vocalized V O C A L I Z E D
 voiced V O I C E D
 vowel V O W E L
 vowels V O W E L S
+w W
+when W H E N
 which W H I C H
 within W I T H I N
 word W O R D
 words W O R D S
 x X
 y Y
+z Z
 zero Z E R O

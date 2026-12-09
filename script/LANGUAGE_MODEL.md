@@ -56,8 +56,8 @@ Scores are raw decoder scores, not probabilities; compare ranks within an
 utterance and model run.
 
 The reference model `stringtruth-reference-trigram` is trained on all active
-2021, 2023, and 2025 reference transcripts. This is an in-sample reference LM,
-not a held-out evaluation. Corpus preparation lowercases text, removes sentence
+benchmark reference transcripts (currently 2021, 2023, 2025, and 2026). This is
+an in-sample reference LM, not a held-out evaluation. Corpus preparation lowercases text, removes sentence
 punctuation, and applies the spelling/number normalization in `lm_text.sh`.
 
 ```sh
