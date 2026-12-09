@@ -6,8 +6,8 @@
   "files": {
     "benchmark/21/text": "39304ca4d8f95d3ce48b6859ea27338e9b7731c6c8d32e6af72760ad2e7feb1f",
     "benchmark/23/text": "c895a1c9fc270fa1e2ab71e0e58ebee8d1a6fe3e5ea4c95912d514fafda29f72",
-    "benchmark/25/text": "fd2304ec45c93b97e631ab9359091a36b3b4d11c96df0689259b64c224cd84db",
-    "benchmark/26/text": "b712d7797f2863c599d33fd3a1d7f65b5d13f37a9381bd2899213cb9139c8b8b",
+    "benchmark/25/text": "8b68f66b8e327791005805f5fd3e3c06a6330d1995b8b1a00bf3e847df416b1d",
+    "benchmark/26/text": "190b0b28193863820e658d443a98e5bf34a1078bad13a67eb124707f0b1ddcd8",
     "build/asr/lm_sentences.txt": "a6342222731cbe55015f199a49070235813d5d71b6d5feddd57290faf85f0693",
     "build/asr/lexicon-reference.txt": "4d25524642f7b028c1c890a7ba8d936c132f2b2ade35435869e7b83ffa89b371",
     "build/asr/tokens.txt": "38ded344dc2c72d2eed17e4a6162cf5c0ee5afc781f61ee8d64ab0fa45e32451",

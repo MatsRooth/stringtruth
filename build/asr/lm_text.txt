@@ -24,10 +24,10 @@ ailan26-b-2 letter six is a consonant that immediately follows a vowel
 ailan26-b-3 every consonant that follows the e is capitalized
 ailan26-b-4 some consonant that precedes the a is capitalized
 ailan26-ps2b every p that follows some t precedes some k that follows some e
-aj626-b-1 every letter that precedes letter six is a consonant
-aj626-b-2 letter three is a vowel that is capitalized
-aj626-b-3 the vowel that immediately follows a b is capitalized
-aj626-b-4 the consonant that is adjacent to an o is a t
+speaker26c-b-1 every letter that precedes letter six is a consonant
+speaker26c-b-2 letter three is a vowel that is capitalized
+speaker26c-b-3 the vowel that immediately follows a b is capitalized
+speaker26c-b-4 the consonant that is adjacent to an o is a t
 alder-p-1 every consonant that a vowel precedes follows it immediately
 alder-p-10 no capitalized vowel that precedes a capitalized consonant precedes it immediately
 alder-p-2 no vowel that precedes a consonant precedes it immediately
@@ -67,11 +67,11 @@ anna_a_6 there is no vowel
 anna_a_7 there are some vowels
 anna_a_8 a vowel is capitalized
 anna_a_9 some vowels are not capitalized
-ant126-b-1 all vowels precede letter eight
-ant126-b-2 all consonants following letter two are capitalized
-ant126-b-3 the first e following t precedes letter six
-ant126-b-4 the vowel that is two letters before t is not capitalized
-ant126-ps2b no vowel that is capitalized that some consonant follows follows some t
+speaker26d-b-1 all vowels precede letter eight
+speaker26d-b-2 all consonants following letter two are capitalized
+speaker26d-b-3 the first e following t precedes letter six
+speaker26d-b-4 the vowel that is two letters before t is not capitalized
+speaker26d-ps2b no vowel that is capitalized that some consonant follows follows some t
 aoshiro26-b-1 a vowel that follows a consonant follows letter four
 aoshiro26-b-2 some odd letter that follows letter two is an e
 aoshiro26-b-3 the consonant that immediately follows the t is an h
@@ -184,27 +184,27 @@ avni-b-2 some consonant that immediately precedes letter four is capitalized
 avni-b-3 some vowel that is adjacent to the t is capitalized
 avni-b-4 some consonant that immediately follows the a is capitalised
 avni26-ps2b some consonant that every vowel precedes follows no vowel that follows letter two
-ax38-c-1 some vowel that follows a vowel precedes a t that is adjacent to a vowel
-ax38-c-10 only two vowels follow a vowel that precedes a p precede a vowel that is adjacent to an o
-ax38-c-11 only two vowels that follow a vowel that precedes a p precedes a vowel adjacent to an o
-ax38-c-12 only two vowels follow a vowel that precedes a p that precedes a vowel adjacent to an o
-ax38-c-2 some vowel that a vowel follows precedes a t that is adjacent to a vowel
-ax38-c-3 some vowel follows a vowel that precedes a vowel adjacent to a t
-ax38-c-4 some vowel a vowel follows precedes a vowel adjacent to a t
-ax38-c-5 at least one vowel that follows a consonant follows a consonant that follows a p
-ax38-c-6 at least one vowel a consonant follows follows a consonant that follows a p
-ax38-c-7 at least one vowel follows a consonant that follows a consonant that follows a p
-ax38-c-8 at least one vowel a consonant follows follows a consonant that follows a p
-ax38-c-9 only two vowels that follow a vowel that precedes a p precede a vowel that adjacent to an o
-ax38-d-1 vowels occur one time
-ax38-d-2 consonants occur before vowels four times
-ax38-d-3 consonants that follow consonants occur one time
-ax38-d-4 consonants that precede vowels that precede vowels occur once
-ax38-d-5 the letter a occurs three times
-bar234-b-1 the fifth letter is a consonant
-bar234-b-2 the fourth letter comes before a vowel
-bar234-b-3 the vowel that comes before a consonant is the first letter
-bar234-b-4 the consonant is the last letter of the string
+speaker25a-c-1 some vowel that follows a vowel precedes a t that is adjacent to a vowel
+speaker25a-c-10 only two vowels follow a vowel that precedes a p precede a vowel that is adjacent to an o
+speaker25a-c-11 only two vowels that follow a vowel that precedes a p precedes a vowel adjacent to an o
+speaker25a-c-12 only two vowels follow a vowel that precedes a p that precedes a vowel adjacent to an o
+speaker25a-c-2 some vowel that a vowel follows precedes a t that is adjacent to a vowel
+speaker25a-c-3 some vowel follows a vowel that precedes a vowel adjacent to a t
+speaker25a-c-4 some vowel a vowel follows precedes a vowel adjacent to a t
+speaker25a-c-5 at least one vowel that follows a consonant follows a consonant that follows a p
+speaker25a-c-6 at least one vowel a consonant follows follows a consonant that follows a p
+speaker25a-c-7 at least one vowel follows a consonant that follows a consonant that follows a p
+speaker25a-c-8 at least one vowel a consonant follows follows a consonant that follows a p
+speaker25a-c-9 only two vowels that follow a vowel that precedes a p precede a vowel that adjacent to an o
+speaker25a-d-1 vowels occur one time
+speaker25a-d-2 consonants occur before vowels four times
+speaker25a-d-3 consonants that follow consonants occur one time
+speaker25a-d-4 consonants that precede vowels that precede vowels occur once
+speaker25a-d-5 the letter a occurs three times
+speaker26e-b-1 the fifth letter is a consonant
+speaker26e-b-2 the fourth letter comes before a vowel
+speaker26e-b-3 the vowel that comes before a consonant is the first letter
+speaker26e-b-4 the consonant is the last letter of the string
 basalt-p-1 there are more capitalized letters than letters that are not capitalized
 basalt-p-10 more consonants than vowels precede a vowel that immediately precedes letter five
 basalt-p-2 there are fewer odd consonants than even consonants
@@ -502,15 +502,15 @@ geoff26-b-3 some letter that is adjacent to a vowel is after the c
 geoff26-b-4 all vowels are before the d that is after a vowel
 geoff26-ps2b some consonant that every t that precedes some vowel follows precedes some p
 george26-ps2b some vowel that letter four follows follows every consonant that some vowel follows
-gm463-b-1 an e that is capitalized immediately follows letter four
-gm463-b-2 every consonant that precedes letter six is capitalized
-gm463-b-3 the vowel that is capitalized is final
-gm463-b-4 the letter that immediately precedes the z is a vowel
-gn23626-b-1 the letter that immediately follows letter four is a vowel
-gn23626-b-2 the letter that immediately precedes letter six is capitalized
-gn23626-b-3 the t that appears in the string is immediately followed by a vowel
-gn23626-b-4 the a that appears in the string is immediately preceded by a consonant
-gn23626-ps2b some vowel follows a p that some consonant that a k follows precedes
+speaker26f-b-1 an e that is capitalized immediately follows letter four
+speaker26f-b-2 every consonant that precedes letter six is capitalized
+speaker26f-b-3 the vowel that is capitalized is final
+speaker26f-b-4 the letter that immediately precedes the z is a vowel
+speaker26g-b-1 the letter that immediately follows letter four is a vowel
+speaker26g-b-2 the letter that immediately precedes letter six is capitalized
+speaker26g-b-3 the t that appears in the string is immediately followed by a vowel
+speaker26g-b-4 the a that appears in the string is immediately preceded by a consonant
+speaker26g-ps2b some vowel follows a p that some consonant that a k follows precedes
 groot_a_1 there are two vowels
 groot_a_10 some vowels are capitalized or no consonant is capitalized
 groot_a_2 most consonants are capitalized
@@ -590,14 +590,14 @@ heather-p-6 all vowels that follow letter two are the same
 heather-p-7 some consonants that immediately precede vowels are the same
 heather-p-8 letter one and letter two and letter three are the same
 heather-p-9 letter two and letter three are not the same
-hsb68-b-1 letter six immediately follows a vowel or a t
-hsb68-b-2 letter one is the same as letter six
-hsb68-b-3 the first a is not letter three
-hsb68-b-4 the q immediately precedes a u
-iac38-b-1 letter four is a consonant that immediately follows a vowel
-iac38-b-2 every letter that precedes letter six is a vowel
-iac38-b-3 the vowel that immediately follows a b is an a
-iac38-b-4 the first consonant is a letter that immediately precedes a vowel
+speaker26h-b-1 letter six immediately follows a vowel or a t
+speaker26h-b-2 letter one is the same as letter six
+speaker26h-b-3 the first a is not letter three
+speaker26h-b-4 the q immediately precedes a u
+speaker26i-b-1 letter four is a consonant that immediately follows a vowel
+speaker26i-b-2 every letter that precedes letter six is a vowel
+speaker26i-b-3 the vowel that immediately follows a b is an a
+speaker26i-b-4 the first consonant is a letter that immediately precedes a vowel
 ian-a-1 all glides are capitalized
 ian-a-10 there is some vowel that follows a glide
 ian-a-2 at least one letter that follows letter three is unique
@@ -614,10 +614,10 @@ ian-b-3 all repeated letters follow some voiced glides
 ian-b-4 all glides precede some fricatives that are mirrored
 ian-b-5 more than one p follows some k that precedes every t
 icy-26-ps2b some consonant that letter two precedes follows every vowel that no s follows
-id246-b-1 a vowel that immediately follows letter five is capitalized
-id246-b-2 a consonant that immediately precedes letter four is capitalized
-id246-b-3 every vowel that precedes the t is capitalized
-id246-b-4 every consonant that immediately follows the e is capitalized
+speaker26j-b-1 a vowel that immediately follows letter five is capitalized
+speaker26j-b-2 a consonant that immediately precedes letter four is capitalized
+speaker26j-b-3 every vowel that precedes the t is capitalized
+speaker26j-b-4 every consonant that immediately follows the e is capitalized
 ivan26-ps2b no consonant that is capitalized precedes every vowel that follows some consonant
 jack_a_1 there are three vowels and four consonants
 jack_a_10 all letters are letters
@@ -717,10 +717,10 @@ joe_a_7 there are some consonants capitalized
 joe_a_8 there is a vowel
 joe_a_9 there is a glide
 joey26-ps2b some vowel that every consonant follows that letter three follows precedes some letter
-joi3-b-1 some vowel that immediately follows letter five is capitalized
-joi3-b-2 every consonant that precedes letter four is lowercase
-joi3-b-3 some vowel that is adjacent to the t is capitalized
-joi3-b-4 every letter that follows the a is lowercase
+speaker26k-b-1 some vowel that immediately follows letter five is capitalized
+speaker26k-b-2 every consonant that precedes letter four is lowercase
+speaker26k-b-3 some vowel that is adjacent to the t is capitalized
+speaker26k-b-4 every letter that follows the a is lowercase
 joshua-a-1 some consonant that follows every vowel precedes some consonant that follows every vowel
 joshua-c-1 a consonant that precedes every vowel exists
 joshua-c-10 every vowel that an a follows exists
@@ -805,10 +805,10 @@ kestrel-p-6 some even letter is capitalized and follows a vowel that is adjacent
 kestrel-p-7 no consonant precedes a vowel that it is adjacent to
 kestrel-p-8 every t is adjacent to a vowel that follows a consonant that precedes it
 kestrel-p-9 at least one vowel is adjacent to every capitalized consonant that follows it
-kg444-b-1 letter four which is a vowel is capitalized
-kg444-b-2 letter six which is a consonant is followed by a vowel
-kg444-b-3 the letter that immediately follows the only t is a vowel
-kg444-b-4 the letter that immediately precedes the only b is capitalized
+speaker26l-b-1 letter four which is a vowel is capitalized
+speaker26l-b-2 letter six which is a consonant is followed by a vowel
+speaker26l-b-3 the letter that immediately follows the only t is a vowel
+speaker26l-b-4 the letter that immediately precedes the only b is capitalized
 ktt38-b-1 the seventh letter is a vowel that is capitalized
 ktt38-b-2 the third letter is a vowel that follows a vowel
 ktt38-b-3 the vowel is a letter that is capitalized
@@ -944,7 +944,7 @@ maple-p-6 y follows every vowel if every vowel precedes letter two when capitali
 maple-p-7 every t is adjacent if every letter is vocalic
 maple-p-8 no letter is consonantal if every vowel is a or e when every e precedes every a if capitalized
 maple-p-9 every vowel is unique if every vowel is e when every consonant is g if every g is adjacent and every consonant is not unique
-marieroberts2026-ps2b no vowel that follows every consonant follows a vowel that some e precedes
+speaker26a-ps2b no vowel that follows every consonant follows a vowel that some e precedes
 mateo-a-1 every letter that precedes a t precedes a u
 mateo-a-10 no letter that every consonant follows is capitalized
 mateo-a-2 there is exactly one letter that precedes a d
@@ -1001,15 +1001,15 @@ mihika_b_7 there are no glides
 mihika_b_8 the letter following the initial letter is not a consonant
 mihika_b_9 some letters are vowels
 mjp26-ps2b every vowel that letter two precedes follows some consonant that precedes some t
-mjp378-b-1 some vowel that precedes letter four is an a
-mjp378-b-2 every consonant that follows letter six is a t
-mjp378-b-3 some letter that immediately follows the b is a vowel
-mjp378-b-4 every vowel that precedes the final consonant is an e
+speaker26m-b-1 some vowel that precedes letter four is an a
+speaker26m-b-2 every consonant that follows letter six is a t
+speaker26m-b-3 some letter that immediately follows the b is a vowel
+speaker26m-b-4 every vowel that precedes the final consonant is an e
 mnh26-ps2b every consonant that some vowel follows precedes a vowel that is capitalized
-mnh49-b-1 some vowel that follows letter four is capitalized
-mnh49-b-2 every vowel that precedes letter five is capitalized
-mnh49-b-3 the letter that immediately follows the t is a vowel
-mnh49-b-4 the consonant that is capitalized precedes every vowel
+speaker26n-b-1 some vowel that follows letter four is capitalized
+speaker26n-b-2 every vowel that precedes letter five is capitalized
+speaker26n-b-3 the letter that immediately follows the t is a vowel
+speaker26n-b-4 the consonant that is capitalized precedes every vowel
 moss-p-1 every odd consonant that follows a vowel is adjacent to it
 moss-p-10 there is a vowel that precedes a k and is not adjacent to it
 moss-p-2 no p that precedes a vowel is adjacent to it
@@ -1073,10 +1073,10 @@ nicoletta26-b-2 some consonant that follows letter five is not unique
 nicoletta26-b-3 the capitalized letter is a vowel that follows a consonant
 nicoletta26-b-4 every consonant that follows the k is capitalized
 nicoletta26-ps2b some vowel that precedes every consonant that letter five follows follows some t
-ny224-b-1 some t that follows letter five is capitalized
-ny224-b-2 all s that precedes letter five are not capitalized
-ny224-b-3 the vowel that follows some h precedes t
-ny224-b-4 some consonant follows the capitalized a
+speaker26o-b-1 some t that follows letter five is capitalized
+speaker26o-b-2 all s that precedes letter five are not capitalized
+speaker26o-b-3 the vowel that follows some h precedes t
+speaker26o-b-4 some consonant follows the capitalized a
 olex-a-1 the letter t which starts the string occurs twice
 olex-a-2 the vowels that appear in uppercase occur once
 olex-a-3 the letter s occurs four times in strings that have no vowels
@@ -1277,11 +1277,11 @@ santi-c-6 each letter that a consonant is adjacent to precedes some letter that 
 santi-c-7 some consonant that is adjacent to a vowel that is capitalized follows a letter
 santi-c-8 a vowel that is adjacent to a consonant that is lowercase precedes every consonant
 santi-c-9 each letter that is adjacent to a letter that is a vowel is adjacent to a consonant
-serkturk26-b-1 letter six is a vowel that is capitalized
-serkturk26-b-2 every vowel that precedes letter four is capitalized
-serkturk26-b-3 the consonant that immediately follows an e is capitalized
-serkturk26-b-4 every vowel that follows the k is final
-serkturk26-ps2b every vowel that follows some k precedes no s that is capitalized
+speaker26b-b-1 letter six is a vowel that is capitalized
+speaker26b-b-2 every vowel that precedes letter four is capitalized
+speaker26b-b-3 the consonant that immediately follows an e is capitalized
+speaker26b-b-4 every vowel that follows the k is final
+speaker26b-ps2b every vowel that follows some k precedes no s that is capitalized
 shefali-c-1 some letter that is adjacent to a consonant is repeated and some letter that is capitalized is final
 shefali-c-10 a consonant that a vowel that a p is adjacent to follows is capitalized
 shefali-c-11 a vowel that a letter that follows a t precedes is final

@@ -1,1 +1,0 @@
-cat tar/?? | tar -xv
